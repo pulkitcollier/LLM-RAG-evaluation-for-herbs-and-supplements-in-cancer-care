@@ -1,0 +1,1060 @@
+
+AHCC
+ Yes, cancer patients should consult with their physician before using AHCC, as it induces CYP2D6 and aromatase, which may reduce the activity of drugs such as doxorubicin and letrozole. AHCC may also interact with other dietary supplements, such as probiotics, so it is important to discuss all dietary considerations with a doctor before beginning treatment.
+
+ No, AHCC is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. However, it has been shown to have anti-inflammatory and anticancer effects, to enhance resistance to microbial infections, and to improve T-cell immune responses.
+
+ Yes, AHCC is known to support cancer patients during treatment. Clinical trials have found AHCC to improve prognosis and prevent recurrence after curative resection of hepatocellular carcinoma (10)(31), improve nutrition during neoadjuvant therapy (32)(33), and reduce chemo-associated adverse effects (23)(25). Additionally, AHCC has been found to enhance natural killer cell activity, improve T-cell immune responses, increase dendritic cell number and function, and modulate T regulatory and dendritic cell phenotypes to favor anti-inflammatory responses after antibiotic use.
+
+ Diarrhea and itching were reported in a clinical trial (11).
+
+ You should avoid doxorubicin or ondansetron, as AHCC induces CYP2D6 which may decrease the activity of these drugs. You should also avoid letrozole, as AHCC induces aromatase which may reduce the activity of letrozole.
+
+
+Aloe Vera
+ Cancer patients should be aware that there is a risk of toxic hepatitis and hypokalemia associated with the use of aloe supplements. They should also avoid aloe juice or aloe latex, as these contain anthraquinone, a cathartic laxative. Internal use of aloe should be discouraged due to possible adverse effects and inconclusive clinical data. Moreover, aloe injections for cancer patients have resulted in several deaths.
+
+ Aloe Vera has not been studied specifically for managing common side effects of cancer treatment. Patients with hormone sensitive cancers should consult with their physicians before using it.
+
+ Aloe vera has been studied in cancer patients and has been found to be beneficial. It has been shown to help reduce radiation-induced skin damage, chemo-induced oral mucositis, and it has been suggested to improve tumor regression rate and survival in patients with metastatic cancers. It can also help reduce inflammation, improve wound healing, and reduce body weight and insulin resistance in obese individuals with pre-diabetes or early untreated diabetes mellitus. Clinical studies have shown that topical aloe is superior to silver sulfadiazine creams for second-degree burns and useful for skin graft donor-site healing. Aloe mouthwash has been found to reduce plaque and gingivitis. Constituents of aloe, such as acemannan, emodin, aloeride, and di(2-ethylhexyl)phthalate (DEHP) have immunomodulating and anticancer effects. However, due to possible adverse effects and inconclusive clinical data, internal use of aloe should be discouraged.
+
+ Aloe vera can be used to treat burns, inflammation, side effects from cancer treatment, and diabetes. It has also been shown to reduce plaque and gingivitis, help with oral ulcers, oral submucous fibrosis, and oral lichen planus. In addition, aloe gel complex can reduce body weight and insulin resistance in obese individuals with pre-diabetes or early untreated diabetes mellitus, prevent pressure ulcers in hospitalized orthopedic patients, accelerate split-thickness skin graft donor-site healing, and improve quality of life in patients with systolic heart failure. Adverse reactions associated with inappropriate use of aloe supplements include thyroid dysfunction, liver injury, and acute hepatitis. Hypokalemia has been reported following use of aloe vera during chemotherapy, and toxic hepatitis has been reported in three adults after using aloe preparations for several months.
+
+ Cytochrome P450 substrates.
+
+
+Ashwagandha
+ Cancer patients should avoid ashwagandha if they have hormone sensitive prostate cancer, as it may increase testosterone levels (48). Pregnant women should also avoid ashwagandha as it may induce abortion at higher doses (49). Additionally, patients taking benzodiazepines, anticonvulsants, or barbiturates should likely avoid ashwagandha because it may have both sedative and GABAnergic effects (49).
+
+ Yes, small studies suggest that ashwagandha may be helpful for managing common side effects of cancer treatment, such as nausea, fatigue, and immune system suppression. It has been shown to reduce chemotherapy-induced fatigue and improve quality of life in a small trial of breast cancer patients, and may have cytotoxic, immunomodulating, chemopreventive, and radiosensitizing effects. It also has neuroprotective, anti-inflammatory, and analgesic properties. However, confirmatory research is needed.
+
+ Ashwagandha has demonstrated anticancer effects in vitro against several cancer cell lines (6)(7) and in animal models (1)(21). It was also shown to reduce chemotherapy-induced fatigue and improve quality of life in a small trial of breast cancer patients (31). However, research is still preliminary and confirmatory studies are needed. In addition, ashwagandha may increase testosterone levels and should be avoided in patients with hormone-sensitive prostate cancer (48).
+
+ Ashwagandha may be used to improve energy levels, health, and longevity, as well as to reduce anxiety, stress, fatigue, pain, skin diseases, diabetes, gastrointestinal disease, rheumatoid arthritis, epilepsy, hyperglycemia, hyperinsulinemia, and insulin sensitivity. It may also improve sexual health, male fertility, and relieve perimenopausal symptoms. Additionally, it may help with non-restorative sleep in healthy adults, sleep quality in patients with insomnia, symptoms and stress in patients with schizophrenia, balance in patients with progressive degenerative cerebral ataxias, and osteoarthritis.
+
+ Patients who take benzodiazepines, anticonvulsants, or barbiturates should likely avoid ashwagandha because this botanical may have both sedative and GABAnergic effects (49).
+
+
+Astragalus
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Astragalus. However, they should consult with their physician before using it, as it has estrogenic effects.
+
+ Astragalus has been studied for a variety of uses, including as an immunostimulant and for managing the side effects of cancer treatment. However, the evidence is not comprehensive enough to make a definitive statement about its efficacy in managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Patients should consult with their physicians before using Astragalus.
+
+ Astragalus is not mentioned in the given context. Therefore, there is insufficient evidence to say whether it supports cancer patients during treatment.
+
+ Astragalus can be used to improve immune function, increase stamina, strength, and vitality, decrease fatigue, reduce diabetic ketoacidosis, preserve residual renal function, reduce proteinuria, reduce albuminuria, reduce serum creatinine, reduce cancer-related fatigue, improve quality of life in those with intracranial hemorrhage, reduce chemo-induced nausea and vomiting, reduce chemo-induced gastrointestinal toxicity, reduce radiation-induced lung injury, improve quality of life in patients with hepatocellular cancers, reduce chemo-induced side effects, and counteract memory disorders.
+
+ It is not possible to answer this question without more information about the herbs present in Astragalus and the other drugs that you are taking.
+
+
+Biotin
+ Biotin is abundant in foods such as meat, vegetables, and eggs, and no specific dietary restrictions or considerations need to be taken by cancer patients. However, if a cancer patient is taking certain anticonvulsant drugs long-term, a biotin deficiency may occur and need to be treated with supplementation.
+
+ No, there is insufficient evidence to support the use of biotin for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. There are some case reports that suggest biotin may help reduce chemotherapy-related skin rash, but overall evidence is lacking to support its use for dermatological disorders.
+
+ There is not enough evidence to support the use of biotin for cancer patients during treatment. Although there are some case reports that suggest biotin may help reduce chemotherapy-related skin rash (18), overall evidence is lacking to support its use for dermatological disorders (31). Furthermore, data from large-scale trials suggest that supplementation with beta-carotene, which is a form of biotin, may not lower the risk of prostate cancer (5) (6); and in male smokers over the age 40, it may increase lung cancer incidence (7) (30) (42). The USPSTF recommends against beta-carotene or vitamin E supplements for the prevention of cardiovascular disease or cancer (33).
+
+ Biotin may help with hair loss, brittle nails, and dermatological disorders. It may also help with diabetes, diabetic neuropathy, and multiple sclerosis. Biotin can be found in foods such as liver, kidney, eggs, almonds, sweet potato, soy beans, peanuts, wholegrain cereals, brewer’s yeast, and dairy products.
+
+ Ethanol.
+
+
+Boswellia
+ Boswellia has not been studied in cancer patients, so it is not known if there are any specific dietary restrictions or considerations for cancer patients. It is best to consult with a doctor before taking Boswellia if you have cancer.
+
+ No, the given context does not mention Boswellia being recommended for managing common side effects of cancer treatment. It is noted that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients.
+
+ Boswellia is known to potentially support cancer patients during treatment. Preliminary findings suggest that boswellia may reduce cerebral edema in patients with brain tumors following radio- and radiochemotherapy (23)(43), and topical use of boswellia prevented radiation-induced skin damage in breast cancer patients (32). Boswellia formulations have also helped reduce mammary density, a risk factor for breast cancer (33). Additionally, acetyl-boswellic acids inhibited topoisomerases by competing with DNA for binding sites (20), and acetyl-11-keto-beta-boswellic acid (AKBA) inhibited human prostate tumor growth via inhibition of VEGFR2-induced angiogenesis (22).
+
+ Boswellia has been found to be useful in treating arthritis, ulcerative colitis, coughs, sores, wound healing, asthma, musculoskeletal pain, oral aphthous lesions, bronchial asthma, mild irritable bowel syndrome, and osteo-muscular pain. Adverse reactions include allergic contact dermatitis, gastric bezoar, and mild stypsis.
+
+ Anticoagulant and/or antiplatelet drugs.
+
+
+Broccoli Sprouts
+ Cancer patients should be aware that consuming broccoli sprouts may interact with certain medications. A meta-analysis showed that consumption of cruciferous vegetables has a significant effect on CYP1A2 and glutathione S-transferase-alpha (GST-α), increasing the activities of these enzymes by 20-40% and 15-35%, respectively (24). It is not known if broccoli sprouts would have similar effects, so cancer patients should consult their doctor before using broccoli sprouts. Additionally, in a feasibility study of patients with advanced pancreatic cancer, digestive problems, nausea, and vomiting were observed (19). Therefore, it is recommended to speak with a healthcare professional before using broccoli sprouts, as the potential benefits should be weighed against the potential risks.
+
+ No, there is not enough evidence to suggest that broccoli sprouts are recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Studies have observed digestive problems, nausea, and vomiting in a feasibility study of patients with advanced pancreatic cancer, but there is not enough evidence to suggest that broccoli sprouts are effective in managing nausea and other common side effects of cancer treatment.
+
+ Broccoli sprouts have been studied for their potential to support cancer patients during treatment, although larger studies are needed. In oncology settings, sulforaphane, which is found in broccoli sprouts, has demonstrated anticancer effects against prostate, breast, and urinary cancer cells. In murine models, a prenatal/maternal broccoli sprouts diet appeared to offer greater preventive effects on breast cancer development compared with postnatal early-life treatment. A feasibility study involving advanced pancreatic cancer patients found some benefits with broccoli sprout supplementation, although the study also noted some difficulty in capsule intake and an association with increased digestive symptoms. In addition, a broccoli sprout extract was found to affect changes in gene expression, but not prostate cancer biomarkers in men undergoing prostate biopsy.
+
+ Generally, broccoli sprouts are well tolerated. However, digestive problems, nausea, and vomiting have been observed in some studies.
+
+ It is not known if broccoli sprouts would have any drug interactions, so it is best to consult with a medical professional before taking any medications while consuming broccoli sprouts.
+
+
+Calcium
+ Yes, cancer patients should be aware of dietary restrictions and considerations when using calcium. It is important to maintain a balanced diet containing adequate amounts of sodium, potassium, magnesium, calcium and vitamin D to reduce the risk of hypertension, as well as cardiovascular and cerebrovascular events. Additionally, cancer patients should avoid taking high-dose calcium supplements (>1 g/day) as this may increase the risk for ischemic stroke. Furthermore, calcium plus vitamin D supplementation may elevate the risk for kidney stones. Patients should consult with their oncologists or oncology healthcare teams, as calcium supplements may interact with a number of prescription medications.
+
+ It is not recommended to take calcium supplements for managing side effects of cancer treatment, as the effects of calcium supplementation on cancer risk and side effects of cancer treatment are inconclusive. Studies have suggested potential links between calcium supplementation and increased cardiovascular risk, prostate cancer risk, and gastrointestinal events. It is best to speak with a medical professional for advice on managing side effects of cancer treatment.
+
+ Calcium has been studied for a range of conditions including various cancers (13)(14)(15). In cancer settings, both dietary and supplemental calcium were linked with lower risk of colorectal cancer (13)(29)(93)(99), with dietary calcium more beneficial in reducing the risk of incidence and recurrence of colorectal and advanced adenomas (95). Calcium intake was associated with increased risk for prostate cancer (30)(31). Long-term studies suggest risks associated with calcium in prostate cancers are less strong when phosphorus intake is also considered (34)(35). Data also suggest benefits against cutaneous metastases (100). In women, studies on calcium plus vitamin D supplements for reduced risk reported positive association with ductal carcinoma in situ (DCIS) (96). However, there appear to be no preventive benefits with supplementation for bone mineral density loss in breast cancer patients (7), in older adults (78), or in healthy men (79). Available evidence is insufficient to assess benefits of calcium plus vitamin D supplementation for those receiving androgen deprivation therapy, aromatase inhibitors, or undergoing chemotherapy-induced menopause (7)(43)(44)(97)(98). Patients should consult with their oncologists or oncology healthcare teams,
+
+ Calcium has been studied for a range of conditions including cardiovascular disease, osteoporosis, bone density loss, fracture prevention, premenstrual syndrome, pre-eclampsia, lead poisoning, and various cancers. Long-term use of calcium supplements may be associated with an increased risk of coronary artery calcification and cardiovascular disease, although findings remain debatable. Calcium and vitamin D supplementation may benefit postmenopausal women without risk factors such as coronary heart disease, diabetes, or hypertension. In cancer settings, both dietary and supplemental calcium have been linked with lower risk of colorectal cancer. Calcium plus vitamin D supplementation may reduce bone density loss associated with antiretroviral therapy in HIV patients.
+
+ You should avoid proton pump inhibitors, cardiac glycosides, quinolones, tamoxifen, tetracyclines, and levothyroxine while taking calcium, due to potential herb drug interactions.
+
+
+Cannabis
+ Patients should consult their healthcare provider to determine if there are any dietary restrictions or considerations to be aware of when using cannabis. Cannabis has been studied for its utility in treating symptoms related to cancer, but data indicate that further research is needed to develop a comprehensive understanding of the health effects of cannabis. Cannabis use may be associated with increased perioperative morbidity among elective spine surgery patients, so patients should consult their healthcare provider to determine if any dietary restrictions or considerations are necessary. Additionally, cannabis use may influence metabolism of certain drugs and interfere with certain immunotherapies, so patients should consult their healthcare provider to determine if any dietary restrictions or considerations are necessary.
+
+ According to About Herbs Knowledge Base, there is insufficient evidence to recommend cannabinoids for the management of chemo-induced nausea and vomiting, nausea from advanced cancer, cancer-associated anorexia-cachexia, and taste disturbances. It is also recommended against for use as an adjuvant analgesic for cancer pain. Additionally, a systematic review determined that rigorous evidence is lacking to inform the dosing, safety, and efficacy of cannabinoids in children with cancer.
+
+ Cannabis has been studied for its potential to support cancer patients during treatment. Studies have shown potential benefits in reducing pain due to neuropathy, fibromyalgia, rheumatoid arthritis, and mixed chronic pain (3). Data also indicate benefits of cannabinoids for treating spasticity and neuropathic pain in multiple sclerosis (MS) patients (8). Additionally, cannabis products may be beneficial in reducing chemotherapy-induced nausea and vomiting (10)(15). Rigorous evidence is lacking for recommending cannabinoids to treat symptoms of dyskinesia, Parkinson’s and Huntington’s diseases, irritable bowel syndrome, and addiction (11). However, it is important to note that cannabis use remains illegal under federal law and should not be used by patients with psychiatric, cardiovascular, renal, or hepatic illnesses (38).
+
+ Cannabis may be useful for treating pain due to neuropathy, fibromyalgia, rheumatoid arthritis, and mixed chronic pain; reducing the frequency of seizures for patients with Lennox-Gastaut syndrome or Dravet syndrome; treating spasticity and neuropathic pain in multiple sclerosis patients; reducing chemotherapy-induced nausea and vomiting; improving sleep, functional well-being, and quality of life in patients with high grade gliomas; and decreasing opioid use along with improved pain control in advanced cancer patients. Common side effects include feeling high, dizziness, sedation, dysphoria, and other adverse effects. Cannabis use is associated with high risk of addiction, especially when used from an early age, dependence, and withdrawal syndrome.
+
+ You should avoid cytochrome P450 substrates, immunotherapy (nivolumab), warfarin, fluoxetine, disulfiram, amphetamines, cocaine, atropine, sympathomimetic agents, sedatives or hypnotics, P-glycoprotein substrates, clobazam, buprenorphine, citalopram/escitalopram while taking cannabis, due to possible herb drug interaction.
+
+
+Carnitine
+ Yes, current guidelines do not recommend acetyl-L-carnitine for preventing chemotherapy-induced peripheral neuropathy (CIPN) (54). Low-carb diets may help reverse metabolic abnormalities associated with androgen deprivation therapy (ADT) in prostate cancer patients (60).
+
+ Carnitine may help reduce fatigue in patients undergoing dialysis for end-stage renal disease and chemotherapy-related fatigue in some cancer patients. It may also improve physical performance, reduce oxidative and inflammatory markers, and help improve nutritional status indicators in critically-ill patients. However, it did not improve fatigue in patients with invasive malignancies, reduce risk of death or heart failure in patients with anterior acute myocardial infarction, or improve semen parameters or DNA integrity in male infertility patients. Therefore, Carnitine is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Carnitine is known to support cancer patients during treatment. Evidence suggests that Carnitine supplementation may improve body weight and BMI in overweight and obese individuals, alleviate muscle damage in resistance trained and untrained groups, prevent cardiovascular disease in hemodialysis patients, improve nutritional status indicators, improve symptoms of autism spectrum disorder, improve physical performance in patients undergoing dialysis for end-stage renal disease, improve mental health parameters and biomarkers of oxidative stress in women with polycystic ovary syndrome, improve nutritional status and quality of life in pancreatic cancer patients, reduce vismodegib-associated muscle spasms, and reduce chemotherapy-induced fatigue and improve exercise tolerance. Additionally, a low-carb diet reversed ADT-induced metabolic abnormalities which included reductions in acylcarnitine.
+
+ Reported symptoms and side effects of using Carnitine include flu syndrome, injection-site reaction, pain, pharyngitis, headache, diarrhea, hypertension, dyspepsia, heartburn, and unpleasant body odor. Rarely, hypoglycemia may occur in patients with a rare genetic metabolic disorder after taking carnitine supplements.
+
+ I don't know.
+
+
+Coenzyme Q10
+ Yes, cancer patients should be aware of potential interactions between Coenzyme Q10 and chemotherapy and radiation therapy, as well as potential interactions with warfarin. Additionally, CoQ10 may interfere with the effectiveness of cancer treatments, and it may increase the risk of cancer recurrence in breast cancer patients. Therefore, it is important to discuss the potential risks and benefits of CoQ10 supplementation with a healthcare provider.
+
+ Coenzyme Q10 may reduce nausea, fatigue, and inflammation, although the data is inconclusive. However, it may interfere with the effects of cancer treatments, such as chemotherapy and radiation therapy, so it is not recommended for managing common side effects of cancer treatment. Additionally, indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients.
+
+ Coenzyme Q10 has been investigated in cancer patients, but the evidence is mixed. Some data suggests CoQ10 supplementation may reduce some measures of oxidative stress and inflammatory markers in general population and in patients with chronic diseases, but there is no evidence that it helps control cancer-related fatigue. Studies have shown that CoQ10 may reduce the risk of cardiovascular mortality, modulate expression of insulin, lipid, and inflammatory markers, and reduce pain in patients with diabetic neuropathy. However, a meta-analysis concluded that evidence of benefit in diabetic kidney disease is limited and additional study is needed. In patients on tamoxifen therapy, CoQ10 appeared to lower inflammatory cytokine levels. CoQ10 levels have been positively associated with antioxidant capacity and negatively correlated with inflammation markers post-surgery in patients with hepatocellular carcinoma. However, antioxidant supplementation including CoQ10 before and during treatment was associated with an increased hazard of recurrence in breast cancer patients. More research is needed.
+
+ Coenzyme Q10 may be helpful in reducing cardiovascular mortality, improving cardiac function, reducing pain in diabetic neuropathy, reducing migraine frequency and duration, reducing some measures of oxidative stress and inflammatory markers, improving markers of insulin metabolism, increasing sperm motility, and possibly reducing cancer-related fatigue. Adverse reactions may include nausea, diarrhea, and appetite suppression.
+
+ Warfarin and theophylline.
+
+
+Dong Quai
+ Patients with hormone-sensitive cancers should consult with their physicians before using this herb. Of note, dong quai showed estrogenic activity in vitro, stimulated proliferation of MCF-7 cells, and promoted growth of estrogen receptor-positive breast tumors in a murine model. Therefore, cancer patients should be aware of potential dietary restrictions or considerations when using Dong Quai.
+
+ No, Dong Quai is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. It is traditionally used to treat premenstrual syndrome, dysmenorrhea, and menopausal symptoms.
+
+ Yes, there is some evidence to suggest that Dong Quai may be beneficial for cancer patients during treatment. In vitro studies have demonstrated antitumor, pro-apoptotic, anti-metastatic, and anti-tuberculosis effects, and polysaccharides extracted from the root have been found to protect against cyclophosphamide-induced toxicity, doxorubicin-induced cardiotoxicity, and radiation-induced pneumonitis. Clinical studies have suggested that formulas containing Dong Quai may improve clinical outcomes in patients with acute coronary syndrome and mild-to-moderate renal insufficiency, and also prevented radiation-induced dermatitis in breast cancer patients. Additionally, epidemiological data suggests that there may be a positive association between Dong Quai use and reduced risks of diabetes-related mortality and subsequent endometrial cancer in breast cancer survivors.
+
+ Dong Quai is used to treat premenstrual syndrome, dysmenorrhea, and menopausal symptoms. It may also help with bloating, appetite loss, diarrhea, photosensitivity, gynecomastia, and hypertension.
+
+ Anticoagulants, cytochrome P450 substrates, lisinopril, and dual antiplatelet therapy (DAPT) with aspirin (ASA) and clopidogrel (CLP).
+
+
+Flaxseed
+ Yes, cancer patients should be aware that flaxseed may increase their risk of bleeding disorders and that it may interact with their medications. They should discuss with their doctor before taking flaxseed, especially if they are taking anticoagulant or antiplatelet medications. Additionally, they should avoid eating large amounts of flaxseed during pregnancy as it has been linked with an increased risk of breast cancer in the offspring.
+
+ No, there is not enough evidence to suggest that Flaxseed is recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. While Flaxseed has been found to have some anti-inflammatory, chemoprotective, and renoprotective effects, the clinical evidence is mostly inconclusive. Additionally, Flaxseed has phytoestrogenic effects, so patients with estrogen receptor positive (ER+) breast cancer should consult their physicians before using it.
+
+ Flaxseed has shown potential to support cancer patients during treatment. Animal studies suggest inhibition of growth and metastasis of established human breast cancer with flaxseed is due in part to downregulation of insulin-like growth factor I and expression of the epidermal growth factor receptor (6). Flaxseed also induced apoptosis by significantly upregulating p53 mRNA in breast cancer cell lines (29). In human studies, dietary flaxseed reduced central aortic blood pressure through changes in plasma oxylipins (40)(41). Other studies suggest hormonal effects may play a role in the ability of flaxseed to modulate prostate cancer biology and associated biomarkers (9), and lower serum lipid levels in postmenopausal breast cancer (10). Additionally, flaxseed oil combined with trastuzumab therapy was found to reduce tumor growth in mice (16). However, more clinical research is needed to confirm the effects of flaxseed in cancer patients.
+
+ Flaxseed may help reduce mild menopausal symptoms, improve glycemic control in Type-2 diabetic patients, reduce blood pressure, reduce appetite and hunger, inhibit platelet aggregation, improve symptoms of constipation, reduce inflammation, prevent cardiovascular events, reduce bone resorption, confer renoprotection, reduce tumor biomarkers, reduce androgen levels, reduce cyclical mastalgia, and reduce systemic inflammation. Common side effects include increased bowel movements, constipation, and flatulence.
+
+ Patients taking flaxseed should avoid drugs metabolized by cytochrome P450 enzymes, such as anticoagulants, antihypertensive and hypoglycemic drugs.
+
+
+Folate
+ Cancer patients should be aware that while folate may reduce the risk of certain types of cancer, over-consumption of folic acid supplements may increase the risk of toxicity and some cancers. Folate may also reduce the efficacy of methotrexate in the treatment of acute lymphoblastic leukemia and psoriasis. Dietary restrictions or considerations should be discussed with a healthcare provider or dietitian before taking folate supplements.
+
+ No, Folate is not specifically recommended for managing common side effects of cancer treatment such as nausea, fatigue, or immune system suppression. While Folate may help reduce homocysteine levels, blood pressure, and potentially cognitive function, its efficacy on these conditions have yielded mixed results and more research is needed. Additionally, Folate can reduce the efficacy of certain cancer treatments, such as Methotrexate and Capecitabine.
+
+ Folate has been studied in combination with other B vitamins for its potential to reduce cancer incidence and mortality in patients with ischemic heart disease, but the evidence is mixed. In high doses (5 mg/day), it has been shown to reduce homocysteine levels, a risk factor for cardiovascular disease mortality, and improve BMI in those with high homocysteine levels. Folate supplementation has also been associated with reduced risk of progression of early-to-late age-related macular degeneration, and when added to antipsychotics it may improve symptoms in schizophrenic patients. However, over-consumption of folic acid supplements can increase the risk of toxicity and some cancers, and high folate/low vitamin B-12 status has been associated with impaired cognitive function in older adults. In light of this evidence, it is unclear whether folate supports cancer patients during treatment.
+
+ Folate supplementation may help reduce symptoms of hot flushes in postmenopausal women, although more confirmatory data is needed (86). Folate may help reduce homocysteine levels, a risk factor for cardiovascular disease mortality, and improve BMI in those with high homocysteine levels (89). It may also lower blood pressure in smokers (5)(16) and in patients with CVD and overweight individuals (90). Folate may help reduce risk of first stroke in hypertensive adults (44)(45)(66). It may also help improve cognitive function and reduce plasma inflammatory cytokines (27)(83)(84). Folate may help reduce blood arsenic concentrations of chronically exposed individuals (28). Additionally, it may be associated with lower risk of progression of early-to-late age-related macular degeneration (92).
+
+ You should avoid anticonvulsants, black or green tea, methotrexate, and capecitabine while taking folate, due to herb drug interactions.
+
+
+Glucosamine
+ Cancer patients should be careful when taking glucosamine, as it is metabolized in the liver. People taking anticoagulants or antiplatelet drugs, those with glaucoma or diabetes, and those who are allergic to shellfish should be monitored for potential side effects.
+
+ No, Glucosamine has not been studied in cancer patients and it is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Additionally, supplements with antioxidant properties are not recommended during chemotherapy and radiotherapy.
+
+ No, Glucosamine is not known to support cancer patients during treatment. There is no evidence to suggest that Glyconutrients provide any benefit to cancer patients.
+
+ Glucosamine has been found to have anti-inflammatory effects and is often marketed as a dietary supplement for joint health. It has been studied for osteoarthritis and may reduce pain and improve function in older patients with arthritis that is more severe or for longer periods of time. It may also reduce circulating inflammatory cytokines and improve gut health. However, clinical evidence for temporomandibular joint symptoms is limited, suggesting that it may not be helpful in this regard. It may also be associated with higher risk for cardiovascular disease and liver toxicity.
+
+ No information is provided about Glucosamine, so it is not possible to answer this question.
+
+
+Glutamine
+ yes, patients should consider increasing their glutamine intake through dietary sources, such as dairy products, meat, fish, eggs, and certain vegetables. Additionally, patients should avoid taking glutamine supplements in large doses, as this may cause gastrointestinal symptoms, headache, fever, and infections. It is important to consult a doctor before taking glutamine supplements.
+
+ Glutamine has been studied for its potential role in managing common side effects of cancer treatment, such as nausea, fatigue, and immune system suppression. Studies suggest that glutamine or its derivatives may be useful against chemotherapy-induced nausea, vomiting, and diarrhea in patients with gastric or colorectal cancer, and that enteral nutrition that includes arginine, glutamine, and omega-3 fatty acids may improve short-term survival in stage IV gastric cancer patients. Glutamine may also reduce radiation morbidity in breast cancer patients, treatment-induced mucositis and dysphagia in patients with oropharynx and larynx carcinoma, and delay esophagitis onset in non-small cell lung cancer patients. However, meta-analyses report lack of strong evidence with glutamine for oral mucositis, radiation dermatitis, or radiation-associated gastrointestinal toxicity, and conflicting data indicate no impact on postsurgical complications or infections in cancer patients. Therefore, more research is needed to determine whether glutamine is a safe and effective way to manage cancer-related side effects.
+
+ Glutamine is sometimes used to support cancer patients during treatment. Evidence suggests glutamine may reduce chemotherapy-induced nausea, vomiting, and diarrhea in patients with gastric or colorectal cancer, improve short-term survival in stage IV gastric cancer patients, reduce radiation morbidity in breast cancer patients, delay esophagitis onset in non-small cell lung cancer patients, reduce mucositis and dysphagia in patients with oropharynx and larynx carcinoma, reduce postsurgical complications or infections in cancer patients, and reduce treatment-induced mucositis and dysphagia in patients with oropharynx and larynx carcinoma. Additionally, it may help prevent sorafenib-associated hand-foot skin reactions in patients with advanced hepatocellular carcinoma, and reduce length of hospital stay in patients with colorectal cancer. However, meta-analyses report lack of strong evidence with glutamine for oral mucositis, radiation dermatitis or radiation-associated gastrointestinal toxicity, and more research is needed to resolve these ambiguities. In pediatric patients with acute lymphoblastic leukemia, glutamine may have benefits against oral mucositis and chemo-induced peripheral neuropathy.
+
+ Glutamine may help reduce symptoms of irritable bowel syndrome, reduce pain crises in sickle cell anemia, reduce chemotherapy-induced nausea, vomiting, and diarrhea in patients with gastric or colorectal cancer, reduce mucositis and dysphagia in patients with oropharynx and larynx carcinoma, delay esophagitis onset in non-small cell lung cancer patients, reduce radiation morbidity in breast cancer patients, reduce postsurgical complications and infections in cancer patients, and reduce acute radiation-induced esophagitis in patients with advanced thoracic malignancies. Common side effects reported with oral glutamine include peripheral edema, gastrointestinal symptoms, headache, fever, and infections.
+
+ You should avoid taking methotrexate while taking glutamine, as glutamine may preferentially increase tumor retention of MTX, thereby increasing its therapeutic efficacy.
+
+
+Green Tea
+ Yes, cancer patients should take caution when using green tea. The United States Pharmacopeia includes a warning to not take green tea on an empty stomach and to take it with food, as well as to discontinue use and consult a healthcare practitioner if symptoms of liver trouble arise. Additionally, some studies suggest that regular green tea consumption may increase breast cancer risk in some postmenopausal women. Therefore, cancer patients should speak to their doctor before taking green tea or any other dietary supplement.
+
+ Green tea may help relieve radiation-induced dermatitis in breast cancer patients (20)(21), and may reduce radiation-induced esophagitis in lung cancer patients (18). However, there is no evidence that green tea can reduce nausea, fatigue, or immune system suppression, and it is generally recommended to take it with food to reduce the risk of side effects.
+
+ Green Tea has been studied for its potential to support cancer patients during treatment. Studies have suggested that green tea consumption may reduce risk of dementia, hypertension, cardiovascular disease, and all-cause but not cancer-related mortality. Additionally, topical EGCG may help relieve radiation-induced dermatitis in breast cancer patients. However, there is conflicting data on whether green tea can reduce risk of gastric and esophageal cancers, colorectal adenomas, and malignant lymphoma or multiple myeloma. Additionally, regular green tea consumption may actually increase breast cancer risk in some postmenopausal women. Therefore, further studies are needed to determine whether green tea provides any benefits to overall cancer risk.
+
+ Nausea, abdominal pain, transaminitis, weight gain, indigestion, insomnia, elevated liver enzymes, rectal bleeding, pruritic swelling/darkening of lower lip, thrombotic thrombocytopenic purpura, and autoimmune hepatitis may be experienced with green tea or green tea extract use.
+
+ Avoid anticoagulants/antiplatelets, bortezomib, tamoxifen, verapamil, irinotecan, CYP3A4 substrates, UGT substrates, acetaminophen, nadolol, palbociclib, ticagrelor, atorvastatin, rosuvastatin, ziprasidone, and nintedanib while taking green tea due to herb-drug interactions.
+
+
+Licorice
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using licorice. However, because Avlimil contains botanical ingredients that have estrogenic effects, patients with hormone sensitive cancers should consult with their physicians before using it.
+
+ Yes, licorice has been suggested to help with chemotherapy-induced gastrointestinal toxicity in colorectal cancer patients, as well as reducing postoperative sore throat. Studies have also found licorice to be useful against oral mucositis during radiotherapy. It may also be beneficial in reducing fatigue and immune system suppression, but more research is needed in these areas.
+
+ Licorice has been studied for its possible effects on cancer patients. Preclinical findings suggest anti-cancer, anti-inflammatory, and hepatoprotective effects. Clinical data suggest benefits in reducing dyspepsia and hyperlipidemia. A systematic review and meta analysis found herbal formulas containing licorice to alleviate chemo-induced gastrointestinal toxicity in patients with colorectal cancer. Licorice use also improved symptoms in patients with Parkinson’s disease, suggesting neuroprotective effects. Licorice is thus thought to be beneficial to cancer patients.
+
+ Licorice can be used to treat GI disorders, peptic ulcers, hepatitis, bronchitis, and inflammation. Side effects may include hypertension, hypertensive retinopathy and nephropathy, lethargy, muscle pain, sodium retention, hypokalemia, adrenal crisis, ventricular fibrillation, cardiac arrhythmias, glycyrrhizic acid poisoning, leukoderma, thrombocytopenia, pseudohyperaldosteronism, carpal tunnel syndrome, intracranial hemorrhagic stroke, cerebral microbleeds, early preterm births, cardiac arrest, severe refractory hypokalaemia with hypertensive crisis and acute pulmonary oedema, arterial hypertension, metabolic alkalosis, idiopathic mesenteric phlebosclerosis, and lethal arrhythmia.
+
+ Licorice can interact with CYP450 substrate drugs, so you should avoid taking any drugs metabolized by these enzymes.
+
+
+Melatonin
+ Cancer patients should be aware that melatonin may interfere with the expression of estrogen receptors, and may also act as a selective estrogen receptor modulator (SERM) and an aromatase inhibitor. Therefore, patients with hormone-sensitive cancers should consult a physician before using melatonin. Patients should also note that melatonin is a free-radical scavenger, and may reduce X-ray-induced DNA damage. Dietary restrictions or considerations may depend on the individual’s medical condition, and therefore should be discussed with a physician.
+
+ Yes, melatonin has been studied in cancer patients and has been found to help reduce side effects such as fatigue, chemotherapy-induced thrombocytopenia, asthenia, and neurotoxicity, as well as improve cognitive function, sleep quality, and depressive symptoms. Additionally, it has been found to reduce the incidence of oral mucositis caused by chemo- and radiotherapy.
+
+ Melatonin has been studied as a potential support for cancer patients during treatment, and the evidence suggests that it may reduce chemotherapy and radiotherapy side effects, improve sleep quality, reduce incidence of oral mucositis caused by chemo- and radiotherapy, and modulate expression of genes crucial for DNA repair. Additionally, melatonin may reduce incidence of chemotherapy side effects including thrombocytopenia, asthenia, and neurotoxicity, improve cognitive function, reduce perioperative anxiety, and minimize radiotherapy-induced reduction in blood cell counts. However, meta-analyses did not find any significant effects with melatonin on insomnia disorder, secondary sleep disorders associated with medical, neurological, or substance abuse disorders, or on sleep quality in menopausal women.
+
+ Drowsiness, alterations in sleep patterns, improved sleep duration, improved sleep quality, decreased sleep latency, improved cognitive outcomes, decreased surgery-associated anxiety and pain, decreased frequency of migraine attacks, improved subjective sleep quality, improved delirium in hospitalized patients, improved quality of life and survival time, delayed menopause in pre-menopausal women, decreased incidence of chemotherapy and radiotherapy side effects, protection against radiation-induced genotoxicity, reduction of oral mucositis caused by chemotherapy and radiotherapy.
+
+ Nifedipine, CYP1A2 substrates, anticoagulants, and rhubarb.
+
+
+Omega-3
+ Yes, cancer patients should be aware of potential interactions between Omega-3 and other medications and supplements. Omega-3 supplements can interact with warfarin, glucocorticoids, and pazopanib, which can lead to elevated INR, subdural hematoma, irreversible coagulopathy, and stomatitis/oral mucositis, respectively. Additionally, high-dose omega-3 supplements may potentiate adverse effects of glucocorticoids in a murine model. Therefore, cancer patients should speak to their healthcare provider before taking Omega-3 supplements.
+
+ Yes, omega-3 is recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Omega-3 fatty acids have anti-inflammatory properties, which can help reduce the inflammation associated with cancer and its treatment, and may also help reduce the risk of infection. In addition, omega-3 may help reduce nausea, fatigue, and other side effects associated with chemotherapy. It is important to talk to a doctor before taking omega-3 supplements, as these can interact with certain medications.
+
+ Yes, Omega-3 is known to potentially support cancer patients during treatment. Studies have found that it may delay tumor progression in those with colorectal cancer (49) and may increase efficacy of chemotherapy, improve survival (38), and help maintain weight and muscle mass (39) in patients with non-small cell lung cancer (NSCLC). Additionally, a positive correlation was reported between adherence to supplementation and the ability to reduce weight loss during radiotherapy (83). However, conflicting data suggest otherwise (59)(82) and when combined with cigarette smoking, beta-carotene supplements may reduce the efficacy of cancer therapies, resulting in increased recurrence and mortality (8).
+
+ Omega-3 may reduce depressive symptoms, lower cholesterol, reduce the risk of heart attack, reduce inflammation, improve learning and memory function, reduce sensitivity to sunburn and ultraviolet radiation, reduce symptoms of systemic lupus erythematosus, improve insulin sensitivity and adipocyte function, improve quality of life scores, help maintain weight and muscle mass, and improve survival. Common side effects include fishy aftertaste, loose stools, nausea, gastrointestinal events, and atrial fibrillation.
+
+ Warfarin, glucocorticoids, and pazopanib.
+
+
+Probiotics
+ Yes, cancer patients should be aware of certain dietary restrictions and considerations when using probiotics. Patients who are immunocompromised, have a central venous catheter, or are critically ill should not take probiotics containing S. boulardii (42). Probiotics should also not be given to newborns with very low birth weight, clinical instability, umbilical catheters, and to those with congenital abnormalities or stage III asphyxia (43). Additionally, available evidence suggests that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92). Therefore, cancer patients should consult with their doctor before taking probiotics.
+
+ Yes, based on the given context, probiotics may be recommended for managing common side effects of cancer treatment such as diarrhea, gastrointestinal function after surgery, chemo-related cognitive impairment, and radiation-induced mucositis. However, more well-designed studies are needed to determine the effectiveness of probiotics for other side effects such as nausea, fatigue, or immune system suppression.
+
+ Yes, probiotics are known to support cancer patients during treatment. Evidence from preliminary studies indicate that probiotics may have anti-carcinogenic potential. Oral administration of Lactobacillus casei BL23 had a protective effect against dimethyl hydrazine-induced colorectal cancer (23), and a probiotic mixture attenuated the growth of hepatocellular carcinoma (24). A murine melanoma model suggests that manipulating microbiota may modulate cancer immunotherapy by enhancing antitumor immunity through administering a Bifidobacterium strain (71). Furthermore, probiotics may help control symptoms associated with cancer treatments, such as reducing the severity and frequency of treatment-associated diarrhea, promoting recovery of gastrointestinal function following gastrointestinal cancer surgery and craniotomy, and reducing oral Candida following radiotherapy in patients with head and neck cancer (88).
+
+ Probiotics may be useful in treating or preventing diarrhea, inflammatory bowel disease, gastroenteritis, irritable bowel syndrome, urinary tract infections, cancer treatment-associated side effects, reducing periodontal parameters and halitosis associated with severe periodontitis, improving memory impairment, reducing glycemic and inflammatory markers in patients with non-alcoholic fatty liver disease, preventing severe necrotizing enterocolitis in preterm infants, reducing acute diarrhea in children, reducing the severity and frequency of treatment-associated diarrhea, promoting recovery of gastrointestinal function following gastrointestinal cancer surgery, craniotomy, and lactational breast abscesses, reducing the incidence of eczema in late infancy, reducing fasting blood glucose level in adults, improving lipid metabolism, and reducing the risk of proteinuric kidney disease. However, there is limited evidence to support their use due to small sample size, poor methodology, variation in the species and strains of bacteria, and in the dosage and duration of administration. Additionally, probiotics have been associated with adverse reactions including bacteremia, fungemia, and sepsis.
+
+ You should avoid alcohol and drugs that are metabolized by the hepatic drug-metabolizing enzyme Cyp4v3, such as immune checkpoint blockade treatment in cancer patients.
+
+
+Psilocybin
+ Cancer patients should avoid using psilocybin, as early observational data suggests that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment.
+
+ No, Psilocybin is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. In fact, early observational data suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92). There is no evidence that psilocybin is effective or safe for treating cancer-related side effects.
+
+ No, psilocybin is not known to support cancer patients during treatment. The context mentions that early observational data suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92). Additionally, psilocybin has not been clinically studied in cancer patients, nor is it listed as a professional use for cancer patients.
+
+ Psilocybin has been studied for its potential to treat alcohol use disorder, tobacco use disorder, treatment-resistant depression, end-of-life anxiety, existential and spiritual well-being, long-standing depression, obsessive compulsive disorder, cluster headaches, migraines, demoralization with an AIDS diagnosis, suicidal ideation, and depression and anxiety. It has also been associated with transient headache, increased blood pressure and heart rate, anxiety, confusion, fatigue, nausea, vomiting, dizziness, suicidal ideation or behavior or self-injury, Takotsubo cardiomyopathy, rhabdomyolysis, prolonged mania, psychosis, severe depression, unpredictable behavior, manic episode, and persistent pupillary changes.
+
+ You should avoid antidepressants/antipsychotics, serotonergic drugs, and UGT substrates while taking psilocybin due to potential drug interactions.
+
+
+Soy
+ Yes, cancer patients should be aware of potential interactions between soy and medications used to treat their cancer. Soy may affect the efficacy of tamoxifen, aromatase inhibitors, CYP450 substrates, P-Glycoprotein substrates, UGT substrates, and membrane organic anion-transporting polypeptides (OATPs). Soy may also decrease the systemic bioavailability of simvastatin. Additionally, higher intakes of soy or specific isoflavones may promote growth or metastasis or antagonize the effects of tamoxifen. Patients should consult their physicians before using soy supplements.
+
+ Studies suggest that soy supplementation may reduce some side effects from radiation or chemotherapy (42)(43). However, larger studies are needed to determine if soy is recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Soy is suggested to have some potential benefits for cancer patients. Clinical studies have shown that soy intake may reduce risk of prostate (17)(18), lung (19)(20), and endometrial (21)(22) cancers. Prior soy intake was associated with prolonged survival among women with lung cancer (26). It may also help prevent breast cancer (29) or recurrence (30), or reduce mortality (31). Data are conflicting on whether it affects mammographic density (34)(70)(71). Preclinical data suggest higher intakes of soy or specific isoflavones may promote growth or metastasis (44)(45)(46) or antagonize the effects of tamoxifen (47)(48). Patients should consult their physicians about the use of soy supplements, whose long-term safety remains to be determined.
+
+ Soy may help relieve menopausal symptoms, slow bone loss, lower blood pressure and cholesterol levels, reduce risk of prostate, lung, and endometrial cancers, and reduce some side effects from radiation or chemotherapy.
+
+ Tamoxifen, aromatase inhibitors, CYP450 substrates, P-Glycoprotein substrates, UGT substrates, and simvastatin.
+
+
+Turmeric
+ Yes, cancer patients should be aware of potential interactions between turmeric and their medications, as turmeric may interfere with the metabolism of certain prescription drugs (26)(27). Additionally, patients predisposed to kidney stone formation (50) should consult their physicians before using turmeric supplements.
+
+ Turmeric has been studied for its potential benefits in managing common side effects of cancer treatment, such as nausea, fatigue, and immune system suppression. For example, topical application of turmeric or curcumin has been found to help control radiotherapy-induced dermatitis (64)(102). Curcumin lozenges may also affect improvements in patients with oral submucous fibrosis (88). Additionally, pretreatment with turmeric increased the plasma levels of tacrolimus in a murine model (59). However, indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92). Therefore, it is important to consult with a healthcare professional before taking turmeric or any other herbal supplements.
+
+ 
+Yes, turmeric is known to support cancer patients during treatment. Preclinical studies have shown it to have neuroprotective, anti-inflammatory, immunomodulatory, anti-proliferative, and chemopreventive properties. Clinical findings suggest benefits of turmeric for major depressive disorder, improved cognitive performance in elderly Asians, and alleviation of symptoms associated with gastrointestinal issues, irritable bowel syndrome, quiescent ulcerative colitis, and arterial stiffness in patients with type 2 diabetes mellitus. Turmeric has also been found safe and as effective as paracetamol or an NSAID for treating osteoarthritis of the knee. Topical use of turmeric has also been used to reduce the size of lesions in patients with vitiligo. There have also been findings that curcumin may benefit patients with non alcoholic fatty liver disease, and help control symptoms of chronic schizophrenia. In cancer settings, preliminary findings suggest benefits of turmeric in improving quality of life and hematological parameters in breast cancer patients, and in decreasing rates of hand-foot syndrome following capecitabine treatment. Curcumin has also been found to be a safe and tolerable adjunct to FOLFOX chemotherapy, and may delay the onset of radiation
+
+ Turmeric has been associated with reduced symptoms associated with major depressive disorder, gastrointestinal issues, irritable bowel syndrome, quiescent ulcerative colitis, type 2 diabetes mellitus, asthma, and osteoarthritis of the knee. It may also help reduce arterial stiffness in patients with type 2 diabetes mellitus, reduce the size of lesions in patients with vitiligo, and help control symptoms of chronic schizophrenia. However, it may also increase the risk of bleeding, cause allergic dermatitis, contact urticaria, auto-immune hepatitis, iron deficiency anemia, neutropenia, hepatotoxicity/liver injury, and has been linked to one fatality.
+
+ Anticoagulants/Antiplatelets, Camptothecin, Mechlorethamine, Paclitaxel, Doxorubicin, Cyclophosphamide, Norfloxacin, Amphotericin B, drugs metabolized by CYP3A4, CYP1A2, CYP2A6, and CYP2D6 enzymes, Celiprolol, Midazolam, Verapamil, Tacrolimus, Acetaminophen, Ibuprofen, and Aspirin.
+
+
+Vitamin C
+ Cancer patients should consult their physician before taking high doses of vitamin C as this may interfere with chemotherapy drugs or increase the risk of adverse events such as GI upset, kidney stone formation, and hemolytic anemia. Additionally, cancer patients with a history of oxalate kidney stones, renal insufficiency, or hematochromatosis should also consult their doctor before taking vitamin C supplements. Patients should also avoid combining cigarette smoking and beta-carotene supplements as this may reduce the efficacy of cancer therapies and increase recurrence and mortality. Furthermore, alcohol consumption has a negative effect on the chemopreventive property of beta-carotene.
+
+ Some small trials suggest that vitamin C, along with other supplements, may reduce some cancer therapy-induced side effects. However, high-dose vitamin C should only be used in clinical trial settings, and patients should consult their physicians before taking vitamin C supplements as it may increase risk of mortality and nonfatal myocardial infarction in patients with coronary artery disease. Furthermore, it may interfere with cancer treatments that rely on ROS production for their cytotoxic activities.
+
+ Vitamin C has been studied for its potential to support cancer patients during treatment. Oral supplement studies have suggested that vitamin C along with other supplements may reduce some cancer therapy-induced side effects (75)(76), but older trials in advanced cancer patients using 10 g per day of oral vitamin C did not yield significant benefit (29)(30). Intravenous high-dose vitamin C has been used as an alternative cancer treatment (26) and has been observed to selectively sensitize cancer cells (79). High-dose IV ascorbic acid up to 1.5 g/kg/day (34) or used with chemotherapy (74) appears to be well-tolerated. Other preliminary data suggest various regimens may improve quality of life in terminal cancer patients (35) and reduce chemotherapy-associated toxicity (67). However, high-dose IV vitamin C as an anticancer treatment (34)(36) should be considered an investigational drug used only in clinical trial settings, as it did not improve survival in patients with metastatic colorectal cancer (100).
+
+ Common side effects of Vitamin C include nausea, diarrhea, stomach cramps, thirst, increased urinary flow, and mental haze. In rare cases, increased oxalate kidney stone formation, nephrolithiasis, acute renal failure, or renal insufficiency may occur in patients with a history of kidney stones. Hemolytic anemia, severe cyanide poisoning, eroded tooth enamel or dental caries, acute kidney injury, post-infusion mental haze, increased leg edema, oxalate nephropathy, factitious hyperglycemia, intratubular oxalate deposits, methemoglobinemia, sarcoidal granulomatous reaction, and acute oxalate nephropathy may occur in rare cases.
+
+ You should avoid bortezomib, antineoplastic agents (e.g. vincristine, doxorubicin, methotrexate, cisplatin, and imatinib), paracetamol, and beta-blockers when taking Vitamin C due to herb drug interactions.
+
+
+Vitamin D
+ Cancer patients should be aware that long-term supplementation with Vitamin D may not have a meaningful effect on total or cancer mortality more than a decade after supplementation ends (49). Additionally, Vitamin D deficiency is highly prevalent in advanced pancreatic cancer (42) and colorectal cancer (CRC) patients (43). Furthermore, findings on whether Vitamin D protects against cardiovascular (CV) risk factors have varied across populations and regimens. Therefore, cancer patients should consult with their physicians to determine the appropriate amount of Vitamin D needed for health maintenance, as well as the potential risks associated with high doses of supplementation.
+
+ No, Vitamin D is not recommended for managing common side effects of cancer treatment. While there is evidence to suggest Vitamin D may be beneficial for cancer prevention and improved metabolic status, it did not improve fatigue in healthy persons who were Vitamin D-deficient, did not prevent viral URTIs or reduce relapse risk in Crohn's Disease, and did not reduce risk of atrial fibrillation. It also did not significantly reduce upper respiratory tract infections or affect cognition when combined with calcium, protein and a multicomponent exercise training in men treated with ADT for prostate cancer.
+
+ Vitamin D has been studied for its potential effects on cancer prevention and treatment. Studies have shown that normalizing Vitamin D levels (above 30 ng/mL) in lymphoma patients receiving rituximab increased antibody-dependent cell-mediated cytotoxicity. Animal models have also found that Vitamin D3 can induce cell differentiation and antiproliferation, leading to anticancer activity. In addition, Vitamin D3 can upregulate CYP27B1 expression in tumors, which may contribute to its anticancer activity. However, large-scale clinical trials have not found Vitamin D to be effective in preventing cancer or reducing mortality. Therefore, it is important to consult with a healthcare provider to assess the amount of Vitamin D needed for health maintenance.
+
+ Possible side effects or symptoms associated with Vitamin D may include gastrointestinal symptoms, renal disease, nephrolithiasis, hypercalcemia, hypercalciuria, hypervitaminosis in a breastfed infant, life-threatening hypercalcemia, severe hypercalcemia, hypercalcemic crisis, post-prandial food vomiting and severe abdominal pain, acute renal failure and hypervitaminosis A, acute pancreatitis, hypercalcemia and acute kidney injury, and increased risk of pancreatic or aggressive prostate cancer.
+
+ Avoid aluminum hydroxide, atorvastatin, and thiazide diuretics while taking Vitamin D, due to herb drug interactions.
+
+
+5-HTP
+ Cancer patients should discuss the use of 5-HTP with their doctor, as dietary sources of L-tryptophan, which the body converts to 5-HTP, include foods like turkey, chicken, pumpkin seeds, spinach, milk, and bananas that may interfere with chemotherapy or other cancer treatments. Additionally, patients should avoid taking 5-HTP with SSRIs, MAOIs, tricyclic antidepressants, St John’s wort, or SAM-e, as these may also affect serotonin levels.
+
+ No, 5-HTP is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Early observational data suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92).
+
+ 5-HTP is not known to support cancer patients during treatment. There is evidence that suggests it can increase urine 5-HIAA excretion and serum CgA levels, which could lead to misinterpretation of laboratory tests (37)(38). Additionally, 5-HTP should not be taken without the supervision of a doctor if a patient is taking other serotonergic drugs, such as SSRIs, due to the risk of serotonin syndrome.
+
+ 5-HTP may help reduce anxiety, depression, fibromyalgia, insomnia, migraines, and obesity. It may also help to increase weight loss and early satiety.
+
+ Patients taking selective serotonin reuptake inhibitors (SSRIs), monoamine oxidase inhibitors (MAOIs), tricyclic antidepressants, or other serotonergic drugs should avoid taking 5-HTP without the supervision of the treating physician due to the theoretical potential for serotonin syndrome or other side effects. Use of this supplement should also be avoided if taking other supplements such as St John’s wort or SAM-e because these products may also affect serotonin levels.
+
+
+Agaricus
+ It is not known whether there are any specific dietary restrictions or considerations for cancer patients using Agaricus. However, it is important to note that indiscriminate use of commercially available probiotics may be harmful when using immune checkpoint blockade treatment for cancer.
+
+ There is some evidence that Agaricus may help to reduce weight and body fat, improve insulin resistance, and improve quality of life in healthy individuals and in cancer patients who are in remission. However, early observational data suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients, so it is not recommended for managing side effects of cancer treatment.
+
+ Agaricus has been studied for its potential to support cancer patients during treatment. Studies suggest it may improve insulin resistance in diabetic patients (10)(11), reduce weight, body fat, glucose, and cholesterol levels in healthy individuals (12), and improve quality of life in patients with ulcerative colitis (30). An oral agaricus extract improved natural killer cell activity and quality of life in gynecological cancer patients undergoing chemotherapy (7). Other preliminary data show that daily intake of agaricus powder improves quality of life among cancer patients in remission (26). Although no survival improvements were reported with an agaricus extract in multiple myeloma patients, immunomodulatory effects were observed (29). However, it is important to note that agaricus extract did not confer any benefits in elderly women (25). Larger studies are needed to resolve the ambiguity.
+
+ Agaricus has been used to treat arteriosclerosis, hepatitis, hyperlipidemia, diabetes, dermatitis, and cancer. Studies suggest it may improve insulin resistance in diabetic patients, reduce weight, body fat, glucose, and cholesterol levels in healthy individuals, improve quality of life in patients with ulcerative colitis, and improve natural killer cell activity and quality of life in gynecological cancer patients undergoing chemotherapy. It may also help prevent atherosclerosis. Possible side effects include liver damage, cheilitis, and high levels of inorganic arsenic.
+
+ You should avoid drugs that are metabolized by CYP3A4 while taking Agaricus, since it inhibits this enzyme.
+
+
+Alpha-Lipoic Acid
+ Yes. Alpha-Lipoic Acid should be taken with caution in patients with cancer, as high doses can cause hypoglycemic symptoms (4) and other serious conditions. It may also antagonize the effects of chemotherapy and radiation therapy because of its antioxidant properties. Patients should consult with their medical provider before taking Alpha-Lipoic Acid. Additionally, the Controlled Amino Acid Therapy (CAAT) protocol, developed by Angelo John of the A. P. John Institute for Cancer Research, may be beneficial to cancer patients. It involves amino acid and carbohydrate deprivation, and involves the use of supplements like Superoxide Dismutase, curcumin, parsley, quercetin, lycopene, Vitamin D and green tea extract.
+
+ Alpha-Lipoic Acid has been studied as an adjuvant therapy for the management of neuropathy and to improve glycemic control, as well as for reducing inflammation and improving some glucose and lipid parameters. However, it has not been studied specifically for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Alpha-Lipoic Acid is not known to support cancer patients during treatment. Studies on its use in cancer patients are lacking, and there is no evidence to support its use.
+
+ Alpha-Lipoic Acid may improve insulin sensitivity, vasodilation, and neuropathy symptoms in diabetic patients, reduce inflammatory mediators such as CRP, IL-6, and TNF-α, induce mild weight loss and waist circumference reduction in overweight or obese individuals, improve wound healing and scarring, reduce pain after carpal tunnel decompression, and reduce serum markers of inflammation. Adverse reactions may include hypoglycemia, nausea, vomiting, dyspepsia, insulin autoimmune syndrome, recurrent hypoglycemia from IAS, multiple organ failure, pediatric convulsions, and pediatric intoxication/poisoning.
+
+ You should avoid taking hypoglycemic agents while taking Alpha-Lipoic Acid, as ALA may produce synergetic effects.
+
+
+Arginine
+ Yes, people with cancer should be aware that Arginine may reduce blood sugar levels (10) and should be used with caution in patients with diabetes. People with hormone sensitive cancer should also be aware that Arginine contains ginseng, which may have estrogenic effects although data are conflicting (6) (7). Additionally, people with asthma should be aware that Arginine may worsen symptoms (8).
+
+ No, Arginine is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Arginine has not been studied for its use in managing these symptoms, and the Controlled Amino Acid Therapy (CAAT) protocol, which recommends restricting intake of carbohydrates and proteins, does not include Arginine as a supplement.
+
+ Arginine has been studied as a potential supplement to support cancer patients during treatment, but the evidence is mixed. Some studies suggest that arginine-enriched formulas may improve wound healing and immune function, but other studies suggest that these formulas may reduce complications and length of hospital stay. A meta-analysis found that arginine supplementation may increase circulating C-reactive protein in cancer patients, those older than age 60 or with higher baseline CRP levels, or with use of enteral formulas (44). Arginine deprivation-based treatments are also being pursued as potential cancer treatments (31)(32)(37). Additional studies are needed to determine the circumstances under which arginine supplementation could be safe and effective.
+
+ Arginine is used to help with coronary artery and peripheral artery diseases, hypertension, angina, atherosclerosis, migraines, and erectile dysfunction. It may also enhance wound healing, immune function, and athletic performance. Common side effects include reduced blood pressure and potential worsening of symptoms in people with allergen-induced asthma. Arginine may also affect blood sugar levels and should be used with caution in patients with diabetes.
+
+ Anticoagulants, antihypertensive and hypoglycemic drugs.
+
+
+Arnica
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Arnica. However, since Avlimil contains botanical ingredients with estrogenic effects, patients with hormone sensitive cancers should consult their physician before using it.
+
+ No, the research on Arnica does not suggest that it is helpful for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. In vitro studies have found that Arnica has antimicrobial and anti-inflammatory properties, which have been studied in clinical trials for treating osteoarthritis, reducing bruising, and postoperative recovery. However, these studies do not suggest that Arnica is helpful for managing common side effects of cancer treatment. Rigorous research is needed to determine the clinical benefits of homeopathic Arnica.
+
+ Arnica is not specifically mentioned in the given context. Based on the information provided, it is known that certain Ayurvedic herbs, such as curcumin, are being studied for their anticancer potential. Additionally, yoga and meditation have been shown to improve sleep, mood, and quality of life, and reduce stress in cancer patients both during treatment and throughout survivorship. There is currently no evidence to suggest that Arnica has any therapeutic effect on cancer patients during treatment.
+
+ Arnica is traditionally used to treat bruises, sprains, arthritic pain, and muscle aches. Clinical trials suggest that topical arnica is helpful for osteoarthritis and may reduce bruising from rhinoplasty. In vitro studies show that arnica has antimicrobial and anti-inflammatory properties. Possible side effects or adverse reactions may include gastrointestinal distress, internal bleeding, tachycardia, dyspnea, coma, contact dermatitis, and, in the case of infants, hemolytic anemia.
+
+ Warfarin or other anticoagulants.
+
+
+Artemisia annua
+ Cancer patients should consult with their physician before using Artemisia annua, as it contains botanical ingredients that have estrogenic effects and has not been studied in cancer patients. Patients with hormone-sensitive cancers should be especially cautious. Additionally, there are no specific dietary restrictions or considerations that cancer patients need to be aware of when using Artemisia annua.
+
+ No, Artemisia annua has not been studied in cancer patients and there is no reliable evidence to suggest that it would be helpful for managing common side effects of cancer treatment such as nausea, fatigue, or immune system suppression.
+
+ Artemisia annua is not specifically mentioned in the given context. However, Ayurvedic herbs such as curcumin have been studied for their potential to support cancer patients during treatment, and some positive preliminary findings have been reported. Yoga and meditation have also been found to improve sleep, mood, and quality of life, and reduce stress in cancer patients.
+
+ Artemisia annua has been used in traditional Chinese medicine for fevers, inflammation, headaches, bleeding, and malaria. In clinical studies, it has been found to reduce pain in patients with hip or knee osteoarthritis and improve symptoms in patients with seasonal allergic rhinitis. There are also reports of it being used to treat protozoal infections including leishmaniasis, Chagas’ disease, and African sleeping sickness. Possible adverse reactions include hepatitis, acute cholestatic hepatitis, delayed hemolytic anemia, ototoxicity and vertigo, and dermatitis. Contraindications include patients with ulcers or GI disorders.
+
+ CYP450 substrates.
+
+
+Berberine
+ Berberine is generally considered safe when used short-term, but cancer patients may want to consult a healthcare professional before taking it as it may interact with certain medications and interfere with chemotherapy. Additionally, berberine should be avoided by pregnant or breastfeeding women, as it may worsen jaundice in infants or result in kernicterus, a condition in which prolonged high bilirubin levels can cause irreversible effects. In general, it is recommended to avoid taking too much berberine at once and to take it with food to reduce the risk of stomach upset.
+
+ No, Berberine is not recommended for managing common side effects of cancer treatment such as nausea, fatigue, or immune system suppression. Berberine is known to interact with certain drugs and may cause adverse reactions such as anorexia, upset stomach, diarrhea, constipation, or rash. Additionally, early observational data suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients.
+
+ Berberine is not mentioned in the given context. Therefore, we do not know if berberine is known to support cancer patients during treatment, and what evidence supports their use.
+
+ Berberine has been used to treat infections, diarrhea, and inflammatory disorders. It is commonly used to support normal glucose and lipid metabolism and has been shown to reduce hepatic fat and improve metabolic and lipid profiles. It has been found effective in reducing the risk of colorectal adenoma, and may improve anthropometric measures of metabolic disease symptoms. However, some mild side effects may include anorexia, upset stomach, diarrhea, constipation, and rash.
+
+ Berberine should be avoided in combination with Bosutinib, Tacrolimus, Cyclosporin, sulfonylureas, and CYP450 substrate drugs.
+
+
+Black Cohosh
+ Patients with hormone sensitive cancers should consult with their physicians before using black cohosh. Concomitant use of black cohosh with prescription medications has been associated with adverse drug reactions, most commonly involving abnormal hepatic function, hepatitis or hepatotoxicity. Pregnant women should avoid black cohosh because it has the potential to act as an abortifacient. A recent survey reported poor quality control of several black cohosh products. Patients should be aware of these risks and seek professional medical advice before using black cohosh.
+
+ No, Black Cohosh is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. The About Herbs Knowledge Base does not mention any clinical studies which suggest that Black Cohosh can help manage these side effects.
+
+ No, there is no evidence to support the use of Black Cohosh to support cancer patients during treatment. A recent survey reported poor quality control of several black cohosh products (44), and investigations of black cohosh for hot flashes due to breast cancer treatment have yielded mixed results (10)(11)(12). There is also no clinical data that support the efficacy of Hoxsey Herbal Therapy. The US government reported that the 400 patients Hoxsey claimed to have cured never had cancer, were cured before receiving his treatment, still had cancer, or had died from the disease (2). The National Cancer Institute evaluated 77 case reports submitted by Hoxsey and concluded that none showed efficacy (2). The American Cancer Society strongly urges cancer patients not to use the Hoxsey treatment, as no objective evidence exists to support its efficacy (2).
+
+ Black Cohosh can be used to relieve symptoms of menopause and dysmenorrhea, improve sleep, and possibly enhance bone formation. Adverse reactions may include GI upset, rashes, dizziness, headaches, nausea, and vomiting with higher than normal doses; hepatotoxicity; liver injury resembling autoimmune hepatitis; transient autoimmune hepatitis; acute liver injury; bradycardia; orobuccolingual dyskinesia; severe hyponatremia; acute onset mania; and interference with the action of tamoxifen. Pregnant women should avoid black cohosh because it has the potential to act as an abortifacient.
+
+ Black cohosh can interact with blood thinning drugs and antihypertensive and hypoglycemic drugs, so you should avoid those while taking Black cohosh. Additionally, you should avoid ethanol-containing homeopathic medications, as they could interact with escitalopram.
+
+
+Calendula
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Calendula. However, since Avlimil contains botanical ingredients with estrogenic effects, patients with hormone sensitive cancers should consult their physician before using it.
+
+ Calendula has been studied for its effects in radiation dermatitis, vaginal candidiasis, episiotomy pain, and chemotherapy-induced stomatitis. However, there is no evidence to suggest that calendula is effective in managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Calendula has not been studied in cancer patients, so evidence of its use in cancer treatment is lacking. However, preclinical studies have demonstrated anti-inflammatory, antioxidant, antimicrobial, and cytotoxic effects, and topical calendula has been studied for its effects on radiation dermatitis, diabetic foot and venous leg ulcers, vaginal candidiasis, and episiotomy pain. Larger studies are needed to confirm its effects on cancer treatment.
+
+ Wound healing, inflammation, rash relief, improved collagen synthesis, sun-protective activity, and accelerated burn healing.
+
+ It is not possible to answer this question with the information provided in the About Herbs Knowledge Base.
+
+
+Capsaicin
+ Patients should be aware that there is continued controversy over whether capsaicin acts as a carcinogen, co-carcinogen, or anti-carcinogen (16)(17)(18). Therefore, more studies are needed to clarify the roles of capsaicin in relationship to cancer. In the meantime, cancer patients should consult their healthcare provider before taking capsaicin for any purpose and be aware of potential risks.
+
+ No, capsaicin is not recommended for managing side effects of cancer treatment. According to the context, early observational data suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92). Therefore, it is best to check with your doctor before taking any probiotics or herbal supplements.
+
+ There is some evidence that capsaicin may help cancer patients during treatment. Capsaicin has demonstrated chemopreventive and antiproliferative effects against various cell lines including breast, bladder, and prostate cancer cells. A small study suggests utility of a high-concentration dermal capsaicin patch in relieving pain associated with chemotherapy-induced peripheral neuropathy, and oral capsaicin was shown to alleviate oral mucositis pain from cancer therapy. However, there is also evidence that suggests capsaicin may increase the risk of gastric cancer, and long-term topical application was shown to increase skin carcinogenesis in mice treated with a tumor promoter. Therefore, more studies are needed to clarify the roles of capsaicin in relationship to cancer.
+
+ Common symptoms or side effects from using capsaicin include relief from muscle and arthritic pain, relief from psoriasis, relief from post-surgical pain in cancer patients, relief from opioid-refractory pain, relief from postherpetic neuralgia, relief from diabetic or non-diabetic peripheral neuropathy, relief from heterogenous neuropathic pain, relief from neuropathic pain arising from radiculopathies, improved swallowing function in elderly patients with dysphagia, relief from cannabis-associated hyperemesis, relief from rhinitis, and relief from oral mucositis pain from cancer therapy.
+
+ ACE inhibitors, CYP450 2C19 substrates, immunosuppressants (cyclosporin), antihypertensives, antiplatelet drugs, CYP450 3A substrates, P-gp substrates, and theophylline.
+
+
+Cayenne
+ Cayenne should be used with caution in cancer patients due to potential interactions with chemotherapy drugs. Additionally, cayenne may increase the risk of bleeding, so patients should consult with their doctor before taking it. Patients should avoid taking cayenne with anticoagulants, as this could lead to a greater risk of bleeding. Additionally, due to its high capsaicin content, cayenne should be used with caution in patients with GI cancers or chemotherapy-induced mucosal damage, as it may cause further damage.
+
+ No, cayenne is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. While some herbs, such as ginger, are suggested for managing nausea, there is no evidence to suggest that cayenne has any benefit for these side effects.
+
+ Cayenne has been studied for its potential effects on cancer patients during treatment, but the evidence is conflicting. One study found that oral cayenne was effective in relieving oral mucositis pain from cancer therapy, but this relief was temporary and not complete (8). Other studies have shown cytotoxic effects against breast (13), bladder (14), prostate (15), and oral cancer cell lines (16), and multidrug-resistant lymphoma (17). However, a human case-control study suggests an increased risk for gastric cancer with dietary capsaicin (18). Therefore, more studies are needed to clarify the effects of cayenne on cancer patients during treatment.
+
+ Cayenne contains capsaicin, which can cause depolarization of C-fiber polymodal nociceptors and release of substance P, which can heighten sensitivity. It may also lead to increased blood flow to the genital tissue and help muscle relaxation. Potential side effects may include increased bowel movements, frequent urination, swollen glands, skin blemishes, flu-like symptoms, or slight headaches.
+
+ You should avoid taking anticoagulants, antihypertensive, and hypoglycemic drugs while taking cayenne, as they may have additive effects with L-arginine, which is present in cayenne.
+
+
+Chaga Mushroom
+ Cancer patients should be aware that chaga mushroom is not commonly consumed as food due to its bitter nature. Instead, tea made from the whole mushroom is consumed. Patients should consult with a healthcare professional to ensure that chaga mushroom does not interfere with any other medications or therapies they may be taking. Additionally, patients should be aware of the potential adverse reactions associated with chaga mushroom, such as oxalate nephropathy and end stage renal disease.
+
+ Chaga mushroom has preclinical evidence for anti-fatigue, anti-inflammatory, immunomodulating, and antioxidant effects, which suggest potential for managing common side effects of cancer treatment such as nausea, fatigue, and immune system suppression. However, the safety and efficacy of chaga mushroom for this purpose have yet to be evaluated in clinical studies.
+
+ Chaga mushroom may support cancer patients during treatment. In preclinical studies, chaga showed antitumor, anti-mutagenic, antiviral, antiplatelet, antidiabetic, antioxidant, analgesic, immunomodulating, anti-inflammatory, and pain-relieving effects. In addition, chaga extracts and its constituents have inhibitory and pro-apoptotic effects against colon, lung, and liver cancer cells. However, the safety and efficacy of chaga have yet to be evaluated in clinical studies.
+
+ Chaga mushroom may have anti-inflammatory and pain-relieving properties, antioxidant effects, antidiabetic effects, antitumor effects, anti-mutagenic effects, antiviral effects, antiplatelet effects, immunomodulating effects, cognition-enhancing effects, and anti-allergic effects. However, the safety and efficacy of chaga have yet to be evaluated in clinical studies, so potential side effects should be monitored.
+
+ You should avoid antiplatelet or anticoagulant drugs while taking Chaga Mushroom due to the potential for synergistic effects.
+
+
+Chamomile
+ No, there are no specific dietary restrictions or considerations for cancer patients when using Chamomile. However, since this product contains botanical ingredients with estrogenic effects, cancer patients with hormone sensitive cancers should consult with their physician before using it.
+
+ No, chamomile is not recommended for managing common side effects of cancer treatment. The given context is about Essiac, not chamomile.
+
+ Chamomile is not mentioned in the given context and so it is not known whether it supports cancer patients during treatment. Evidence about the effectiveness of herbs in cancer treatment is limited, so it is best to consult with a healthcare provider before using any herbal supplement.
+
+ Chamomile may be used to treat muscle spasms, menstrual disorders, insomnia, ulcers, wounds, stomach disorders, rheumatic pain, hay fever, and hemorrhoids. It may also reduce chronic insomnia, cyclic mastalgia, improve glycemic control in diabetes, reduce anxiety and depression symptoms, and provide pain relief for migraine without aura. Chamomile may also be used to reduce mucositis related to cancer treatment, prevent acute radiation dermatitis, and facilitate healing of peristomal skin lesions.
+
+ Avoid anticoagulants/antiplatelets, sedatives, CYP450 substrates, and cyclosporine while taking chamomile.
+
+
+Cordyceps
+ Patients should consult their physician before taking Cordyceps, as it has not been studied in cancer patients. It may interfere with hormone-sensitive cancers and could potentially interact with other medications and treatments. Additionally, patients should ensure they are receiving adequate nutrition and avoiding any restrictive diets that could lead to nutritional deficiencies.
+
+ No, Cordyceps is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Preclinical studies suggest it has antitumor, radioprotective, antiplatelet, and antidiabetic effects, but it has not been studied for its effects on cancer treatment side effects.
+
+ I don't know.
+
+ Using Cordyceps may help with fatigue, sexual dysfunction, coughs, and as an adaptogen or immune stimulant. It may also improve renal function and reduce nephropathy in renal transplant patients and diabetes patients with renal insufficiency undergoing coronary angiography. However, caution should be taken when using Cordyceps with antidiabetic or anticoagulant/antiplatelet drugs, and those with myelogenous type cancers should avoid it. Possible side effects include excessive bleeding, particularly from dental procedures.
+
+ Drugs metabolized by cytochrome P450 enzymes, such as anticoagulants, antihypertensive and hypoglycemic drugs, phenytoin, and drugs metabolized by CYP3A, CYP1A2, and GST enzymes.
+
+
+Coriolus versicolor
+ Pregnant or breastfeeding women should avoid taking Coriolus and people should be aware of the possible minor adverse effects such as dark colored stools, darkening of fingernails, and low-grade hematological and gastrointestinal toxicities when used in conjunction with chemotherapy. Until safety data become available, it is best to consult with a healthcare professional before taking Coriolus. Additionally, caution should be taken as many over-the-counter Coriolus products are not standardized, making it difficult to compare potency between brands.
+
+ Coriolus versicolor has been studied in combination with chemotherapy, and it has been associated with low-grade hematological and gastrointestinal toxicities. However, it is unclear if these toxicities were due to the Coriolus versicolor itself or to the chemotherapy agents. While Coriolus versicolor may benefit the immune system, it is not known if it is effective for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Coriolus versicolor is known to support cancer patients during treatment. In vitro, Coriolus extracts have been found to induce apoptosis in leukemia cells and inhibit cell-cycle regulatory genes, suppress metastatic behavior, and inhibit HIV-1 glycohydrolase enzyme activity. In clinical studies, PSK has been found to improve survival rates in patients with gastric and colorectal cancers, and PSP appears to benefit patients with advanced non-small cell lung cancer. Coriolus extracts have also been found to have immunomodulatory effects and to reduce the severity of chemotherapy-associated adverse effects.
+
+ Coriolus versicolor has been reported to have immunostimulant, antitumor, and prebiotic properties. Studies suggest that it can improve survival rates in patients with gastric and colorectal cancer, increase CD4+ counts, modulate human intestinal microbiome composition, and reduce mortality risk with adjuvant use. It has also been reported to act as a prebiotic and to modulate human intestinal microbiome composition, and to have clinical benefit over watchful waiting for patients with HPV-related low-grade cervical lesions. Adverse reactions may include dark colored stools, darkening of fingernails, and low-grade hematological and gastrointestinal toxicities when used in conjunction with chemotherapy.
+
+ Pregnant or breastfeeding women should avoid taking Coriolus.
+
+
+Dandelion
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Dandelion. However, patients with hormone sensitive cancers should consult with their physicians before taking Avlimil, since it contains botanical ingredients that have estrogenic effects.
+
+ No, there is no evidence that dandelion is recommended for managing common side effects of cancer treatment. Clinical trials are needed to determine the conditions under which dandelion may be safe and effective. In addition, it can cause allergic reactions and may interact with some prescription drugs.
+
+ Dandelion has been studied in a few preclinical studies for its anticancer properties, such as its effects on melanoma, leukemia, pancreatic, and colorectal cancer cell lines. However, clinical trials are needed to determine the conditions under which dandelion may be safe and effective for cancer patients. There have been a few case reports of potential benefit in patients with blood cancers, but it is unclear whether this was definitively due to dandelion supplementation. More evidence is needed to support the use of dandelion for cancer patients.
+
+ Dandelion is traditionally used to stimulate lactation, stimulate appetite, promote urination, and reduce abscesses. In vitro and in vivo studies suggest dandelion has lipid-lowering, hepatoprotective, antiviral, anticoagulant, diuretic, anti-inflammatory, and antioxidant activities. It may also have anticancer effects against melanoma, leukemia, pancreatic, and colorectal cancer cells. Common side effects may include heartburn, stomach inflammation, dyspepsia, mild diarrhea, hypoglycemia, contact dermatitis, and allergic reactions. Potential drug interactions include diuretics, hypoglycemics, CYP1A2, 3A4 and UGT substrates.
+
+ You should avoid taking diuretics, hypoglycemics, CYP1A2 or CYP3A4 substrates, and UGT substrates while taking dandelion, due to herb drug interaction.
+
+
+Echinacea
+ Patients undergoing chemotherapy should use caution with echinacea, as it may reduce the efficacy of some anticancer medications or cause adverse effects (25)(43)(53). Patients with allergies or asthma should exercise caution with echinacea, as allergic reactions have been reported (54). Patients undergoing blepharoplasty (eyelid surgery), should avoid echinacea because of added increased risk of dry eye syndrome (55).
+
+ No, the 'About Herbs Knowledge Base' does not mention any evidence that Echinacea is effective for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. The 'About Herbs Knowledge Base' states that Echinacea may have anticancer potential evidenced by the cytotoxic effects exerted by an extract and a major compound, cichoric acid, in human colon cancer cells (42), but does not mention any evidence that it is effective for managing common side effects of cancer treatment.
+
+ Echinacea has been studied for its potential as an adjuvant therapy for cancer patients, and some studies have suggested its potential benefits. In a review of 17 clinical trials involving 3,363 participants, echinacea supplements were found to affect reductions in pro-inflammatory cytokines that play a role in the progression of cytokine storm and ARDS. In addition, a study of cancer patients receiving docetaxel found that echinacea did not significantly alter docetaxel pharmacokinetics. However, further research is needed to confirm the efficacy of echinacea in cancer patients.
+
+ Common side effects of using echinacea include headache, dizziness, nausea, constipation, gastrointestinal upset, and rash. Rare side effects include dermatitis and anaphylaxis. Case reports have also linked echinacea to profound thrombocytopenia, severe thrombotic thrombocytopenic purpura, pemphigus vulgaris exacerbation, asymptomatic leukopenia, severe acute hepatitis, severe acute liver failure, hypereosinophilia, bilateral central facial palsy and severe quadriparesis, and acute cholestatic hepatitis. Topical echinacea use has also been linked to eye irritation and conjunctivitis.
+
+ Tamoxifen, Docetaxel, Etoposide, P-glycoprotein (P-gp) substrate drugs, Oseltamivir, and Immunosuppressants.
+
+
+Elderberry
+ Yes, cancer patients should be aware of potential drug interactions with Elderberry, as it may have additive effects with antidiabetic drugs and diuretics. Pregnant or lactating women should avoid use due to potential toxicity and GI distress. Raw or unripe elderberries, leaves, and stems should not be consumed, as they contain cyanogenic glycosides that can cause poisoning.
+
+ No, Elderberry is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression, as it has been associated with adverse reactions such as nausea and vomiting, acute pancreatitis, and autoimmune hepatitis.
+
+ No, Elderberry is not known to support cancer patients during treatment. There is no scientific evidence that suggests Elderberry can help people with cancer.
+
+ Elderberry can be used to reduce cold and flu symptoms, inflammation, high cholesterol, and constipation. Additionally, it may have immunostimulatory effects. Adverse reactions include nausea and vomiting, acute pancreatitis, and autoimmune hepatitis.
+
+ You should avoid antidiabetic drugs, diuretics, and laxatives while taking Elderberry, as Elderberry has hypoglycemic activity and can have additive effects with these drugs. You should also avoid cytochrome P450 substrates, as Ellagic acid inhibits cytochrome P450 enzymes and can affect the intracellular concentration of drugs metabolized by these enzymes.
+
+
+Evening Primrose Oil
+ Patients with hormone-sensitive cancers should use evening primrose oil products with caution, as some commercial evening primrose oil products may contain other phytoestrogen ingredients. Pregnant women should not take evening primrose oil due to increased risk of pregnancy complications.
+
+ Evening Primrose Oil has not been studied in cancer patients. It may be helpful for managing symptoms such as fatigue, diabetic neuropathy, premenstrual syndrome, and menopausal symptoms. However, because some commercial products may contain other phytoestrogen ingredients, patients with hormone-sensitive cancers should use Evening Primrose Oil products with caution.
+
+ Evening Primrose Oil has been studied in cancer patients, but the evidence is inconclusive. It has demonstrated antioxidant and cytotoxic properties in vitro, and remission of hormone-refractory prostate cancer was reported in one patient. However, other studies did not find Essiac (a combination of herbs which includes Evening Primrose Oil) to improve quality of life or mood in breast cancer patients, and a retrospective study found that it did not improve outcomes. Therefore, the evidence for Evening Primrose Oil's use in cancer patients is mixed and more research is needed.
+
+ Evening Primrose Oil is used to treat rheumatoid arthritis, premenstrual syndrome, eczema, fatigue, diabetic neuropathy, and mastalgia. It may also reduce 5-azacitidine-induced skin reactions in patients with myelodysplastic syndrome, improve some lipid profiles, reduce cyclical mastalgia, improve quality of life and decrease hot flash intensity in menopausal women, improve related psychological symptoms in postmenopausal women, and improve clinical and immunological parameters in multiple sclerosis patients. Minor side effects of Evening Primrose Oil may include abdominal pain, indigestion, nausea, softening of stools, and headaches. Labor abnormalities may also occur when the oil is used to shorten gestation and length of labor. Petechiae and ecchymoses have been observed in a newborn whose mother used the oil vaginally and orally 1 week before childbirth, and lipoid pneumonia has been reported in a 50-year-old woman following chronic use.
+
+ Anticoagulants/Antiplatelets, blood pressure medications, and antiretrovirals.
+
+
+Fucoidan
+ Cancer patients may need to consider their anticoagulant medication when taking fucoidan, as it may have additive effects and increase their risk of bleeding. They should also speak to their medical care provider before taking fucoidan to ensure it is safe for them to do so. Additionally, fucoidan is found in several species of brown seaweed, so cancer patients should be sure to include these in their diet or take a fucoidan supplement.
+
+ Fucoidan is not specifically recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. However, in a small study of advanced cancer patients, fucoidan coadministration enabled them to continue chemotherapy, regulated fatigue (29), and reduced levels of pro-inflammatory cytokines (31). Preclinical data suggest that it can help relieve cyclophosphamide-induced intestinal mucosal injury by altering gut flora, resulting in reduced inflammation (30). Oral fucoidan in a small group of volunteers improved mobilization of hematopoietic progenitor stem cells with high levels of CXCR4 expression (28).
+
+ Fucoidan is suggested to support cancer patients during treatment. In humans, fucoidan coadministration enabled patients to continue chemotherapy, regulated fatigue, and reduced levels of pro-inflammatory cytokines (31). In advanced cancer patients, fucoidan coadministration also improved mobilization of hematopoietic progenitor stem cells with high levels of CXCR4 expression (28). In a small study of breast cancer patients, co-administration of fucoidan with either of two hormonal therapies, letrozole or tamoxifen, was well tolerated and did not result in any clinically significant interactions (35). Preclinical data suggest that fucoidan can help relieve cyclophosphamide-induced intestinal mucosal injury by altering gut flora, resulting in reduced inflammation (30).
+
+ Fucoidan may help reduce diastolic blood pressure, LDL cholesterol, pro-viral load, and fatigue. It may also reduce inflammation, improve mobilization of hematopoietic progenitor stem cells, and increase insulin secretion. Adverse reactions may include diarrhea, which improves after stopping fucoidan administration.
+
+ You should avoid anticoagulants such as warfarin and heparin while taking Fucoidan, due to potential interactions which could increase bleeding risk.
+
+
+Ginkgo
+ Ginkgo should be used with caution during pregnancy, especially around childbirth, because its antiplatelet properties may prolong bleeding time. The safety of ginkgo leaf during lactation is not known. Ginkgo may also interact with cytochrome P450, P-glycoprotein, UGT, MATE1, anticoagulants/antiplatelets, NSAIDs, antipsychotics/prochlorperazine, insulin, trazodone, efavirenz, midazolam, amlodipine, and tacrolimus. Therefore, it is recommended to consult a healthcare provider before taking ginkgo if taking other medications or if pregnant or breastfeeding.
+
+ Ginkgo may help reduce chemotherapy-induced nausea and vomiting, as some clinical trials indicate that ginger can reduce nausea and vomiting (33)(34)(35)(36). A systematic review cited the need for further research, but another study suggested that adjuvant ginger supplementation may improve cancer-related fatigue and CIN-related quality of life (58). However, other studies did not show benefit with ginger as an adjunct to CINV prophylaxis (60) or in patients receiving high-dose cisplatin, except in female and head and neck cancer subgroups (61). Therefore, more research is needed to determine efficacy.
+
+No, there is insufficient evidence that ginkgo can support cancer patients during treatment. Studies on ginkgo in cancer patients are quite limited and secondary outcome data from the GEM study does not support the use of ginkgo to reduce cancer risk. In addition, a study found that ginkgo is ineffective in preventing chemotherapy-associated cognitive dysfunction in breast cancer patients.
+
+ Ginkgo can be used to treat circulatory disorders, memory loss, and tinnitus. Reported side effects include hyponatremia, spontaneous bleeding, prolonged bleeding time, seizures, cutaneous reactions, acute hemolytic anemia, and anaphylactic shock.
+
+ You should avoid taking drugs that interact with CYP3A, CYP2B6, aromatase, and c-myc, bcl-2, and c-fos genes while taking Ginkgo, as these interactions may have adverse effects.
+
+
+Ginseng (American)
+ Yes, breast cancer patients should use American ginseng with caution as it may stimulate the growth of breast cancer cells (9). In addition, patients taking warfarin should be aware that American ginseng has been shown to antagonize warfarin’s effects in humans (11). Patients taking CYP3A4 substrates should also be aware that certain ginsenosides have been shown to induce CYP3A4 and may affect the metabolism of drugs that are substrates of this enzyme (19)(20).
+
+ The available evidence suggests American ginseng may help improve glucose control in diabetics, reduce the number and severity of colds, and enhance working memory. It may also have some benefit in reducing cancer-related fatigue, although findings from clinical trials on this are mixed. American ginseng should not be used by breast cancer patients, as it may stimulate the growth of breast cancer cells. It is not recommended for managing nausea, fatigue, or immune system suppression.
+
+ American ginseng has been used to support cancer patients during treatment. Clinical trials have shown mixed results on whether American ginseng can improve cancer-related fatigue, although a large multisite trial suggests benefit and a systematic review/meta analysis reported efficacy of ginseng-containing formulas in reducing fatigue, but not ginseng alone (33). Epidemiological data suggest it may improve survival and quality of life in breast cancer patients (13). Preclinical studies indicate that ginsenosides have anticancer effects, such as antiproliferative and antioxidant properties (14)(17)(18)(22)(26).
+
+ Using American ginseng may help improve strength, immunostimulation, reduce the number and severity of colds, improve memory, control glucose levels in diabetics, and reduce cancer-related fatigue (although the evidence for this is mixed). Adverse reactions may include dry mouth, tachycardia, nausea, vomiting, diarrhea, insomnia, and nervousness.
+
+ Warfarin, CYP3A4 substrates, anticoagulants, antihypertensive and hypoglycemic drugs, MAOIs, imatinib, and raltegravir.
+
+
+Ginseng (Asian)
+ Yes, cancer patients should consult their physicians before using ginseng (Asian) as it has been shown to have estrogenic effects (23). Patients with hormone-sensitive cancers should take caution. In addition, ginseng use should be discontinued at least 1 week before surgery (16) and recommended doses of P. ginseng should not be exceeded (51).
+
+ Yes, Ginseng (Asian) may be recommended for managing common side effects of cancer treatment, such as nausea, fatigue, and immune system suppression. Preliminary data suggest that it can be helpful for type II diabetic patients, can enhance immune functioning in various populations, may benefit patients with prehypertension or hypertension, may help to alleviate idiopathic chronic fatigue, and may reduce cold hypersensitivity of hands and feet in women. It has also been investigated for potential anticancer properties, and epidemiological data in breast cancer patients show improved survival and quality of life with ginseng use. Additionally, ginseng may reduce genotoxicity and improve quality of life in patients with epithelial ovarian cancer. However, ginseng did not relieve surgical menopause symptoms in those with gynecologic cancers, and did not alleviate fatigue in advanced cancer patients.
+
+ Ginseng (Asian) is known to potentially support cancer patients during treatment. There is evidence to suggest it can improve survival and quality of life in breast cancer patients (3), reduce risk of endometrial cancer in breast cancer survivors (38), reduce genotoxicity and improve quality of life in patients with epithelial ovarian cancer (43), and possibly reduce fatigue in advanced cancer patients (44). A systematic review/meta analysis reported efficacy of ginseng-containing formulas in reducing fatigue, but not ginseng alone (53).
+
+ Symptoms or side effects that may be helped by using Ginseng (Asian) include improved glucose control in diabetics, enhanced immune functioning, reduced number and severity of colds, improved working memory, improved menopausal symptoms, and reduced risk of endometrial cancer in breast cancer survivors. Adverse reactions include dry mouth, tachycardia, nausea, vomiting, diarrhea, insomnia, and nervousness.
+
+ Patients should avoid taking anticoagulants, antihypertensive and hypoglycemic drugs, MAOIs, imatinib, CYP3A4 substrates, and raltegravir while taking Ginseng (Asian).
+
+
+Grape Seed
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using grape seed. The studies mentioned in the context suggest that grape seed extract may provide adjunctive benefit in patients with diabetic retinopathy and may be associated with decreased risk of hematologic malignancies. However, no dietary restrictions have been mentioned.
+
+ Based on the given context, there is not enough evidence to recommend Grape Seed for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Preliminary studies in humans suggest grape seed extract can reduce LDL (6), increase total serum antioxidant activity (7), and benefit patients undergoing coronary artery bypass surgery (11). However, topical application of grape seed extract accelerated wound contraction and closure (8), and oral GSPE did not improve radiotherapy adverse effects of tissue hardness, pain, or tenderness in breast cancer patients (14). Further research is needed to assess the clinical benefit of Grape Seed for managing common side effects of cancer treatment.
+
+ Based on the context from the About Herbs Knowledge Base, grape seed extract may provide adjunctive benefit for cancer patients. Preclinical studies suggest cardioprotective and anticancer effects (4, 5, 16, 17) and preliminary studies in humans suggest it can reduce LDL (6), increase total serum antioxidant activity (7), and benefit patients undergoing coronary artery bypass surgery (11). Meta-analyses suggest it may lower systolic blood pressure and heart rate, and supplementation with grape seed may be associated with decreased risk of hematologic malignancies (21). However, more research is needed to assess clinical benefit.
+
+ Grape Seed may help reduce LDL, increase total serum antioxidant activity, and benefit patients undergoing coronary artery bypass surgery. It may also be associated with decreased risk of hematologic malignancies and may provide adjunctive benefit in patients with diabetic retinopathy. Adverse reactions may include gastrointestinal upset.
+
+ It is unclear what drug to avoid while taking Grape Seed, as there is not enough information provided in the context about Grape Seed.
+
+
+Graviola
+ According to the About Herbs Knowledge Base, graviola is widely promoted as an alternative treatment for cancer, but clinical evidence is lacking. In addition, it is unclear whether the neurotoxicity identified in preclinical studies may translate to humans. Therefore, cancer patients should consult with a healthcare professional to discuss any dietary restrictions or considerations when considering Graviola as an alternative treatment.
+
+ No, Graviola is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. According to the About Herbs Knowledge Base, Graviola is used for cancer, infections and other traditional medicine symptoms associated with inflammation and infection. There is no mention of Graviola being used for managing side effects of cancer treatment.
+
+ Graviola has been widely promoted as an alternative treatment for cancer, although clinical evidence is lacking. Lab studies have suggested anticancer effects against breast, lung, colon, prostate, pancreatic, liver, and skin cancer cell lines, but human studies are lacking. In addition, it is unclear whether the neurotoxicity identified in preclinical studies may translate to humans, so more studies are needed to determine safety and efficacy.
+
+ Graviola may be helpful in treating symptoms associated with inflammation and infection, and may also have anti-inflammatory, analgesic, antidiabetic, antiulcer, and antiviral effects. Additionally, Graviola extracts may have anticancer effects in some lab studies, although human studies are lacking. Long-term use of Graviola juice may potentially accelerate the development of neurodegenerative diseases.
+
+ It is not possible to answer this question without more information on Graviola and its drug interactions.
+
+
+Guarana
+ No, there do not appear to be any specific dietary restrictions or considerations for cancer patients when using guarana, according to the About Herbs Knowledge Base. However, it is important to speak with a healthcare provider before using guarana to ensure that it is appropriate for your particular situation.
+
+ Based on the evidence from the About Herbs Knowledge Base, guarana may help reduce chemotherapy-related fatigue, stabilize weight, and increase appetite. However, it did not reduce fatigue post-radiation or in patients with head and neck cancers, and some symptoms worsened compared with a placebo. Therefore, it is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Guarana is promoted as a potential aid for cancer patients during treatment, although evidence is limited. In small studies, guarana supplementation has been associated with improved cognitive performance, mental fatigue, weight stabilization and increased appetite in cancer patients. However, a meta-analysis concluded that guarana was not superior to placebo for cancer-related fatigue and that evidence was of low quality. Further research is needed to confirm the effects of guarana on cancer patients.
+
+ Guarana has been used traditionally to treat fevers, headaches, and dysentery, and is promoted as an appetite suppressant, stimulant, aphrodisiac, and to alleviate fatigue. In clinical studies, guarana supplementation has been found to improve cognitive performance and mental fatigue in healthy adults, reduce chemotherapy-related fatigue, stabilize weight, and increase appetite.
+
+ Anticoagulant or antiplatelet drugs, amiodarone.
+
+
+Huperzia serrata
+ Huperzine A, a purified alkaloid extract from Huperzia serrata, is available as a dietary supplement to promote cognitive function. No specific dietary restrictions or considerations have been reported for cancer patients using Huperzine A. Mild adverse effects have been reported, so it is advised to consult a healthcare professional before consuming the supplement.
+
+ No, Huperzia serrata should not be used to manage common side effects of cancer treatment, as it has been associated with some adverse reactions such as nausea, anorexia, dizziness, vomiting, constipation, insomnia, excitability, thirst, sweating, bradycardia, abdominal pain, somnolence, hyperactivity, nasal obstruction, diarrhea, and edema. Additionally, it has not been studied in cancer patients, so its safety and efficacy is not known.
+
+ Huperzia serrata is not known to support cancer patients during treatment. There is no evidence to support its use for this purpose. A US patent has been filed claiming its use for cancer pain and neuropathy, but no clinical trials for these indications have been conducted.
+
+ Huperzia serrata may help with mild to moderate cognitive dysfunction, vascular dementia, nerve agent poisoning, myasthenia gravis, hepatic reperfusion injury, and diabetes-associated cognitive decline. Adverse effects reported include nausea, anorexia, dizziness, vomiting, constipation, insomnia, excitability, thirst, sweating, bradycardia, abdominal pain, somnolence, hyperactivity, nasal obstruction, diarrhea, and edema. Huperzine A can potentially interact with many drugs including other anticholinergic drugs, dopamine D2 receptor blockers, calcium channel blockers, and beta adrenergic receptor antagonists.
+
+ CYP450 substrates, acetylcholinesterase inhibitors, dopamine D2 receptor blockers, calcium channel blockers, and beta adrenergic receptor antagonists.
+
+
+Indole-3-Carbinol
+ Cancer patients should be aware that Indole-3-Carbinol is found in cruciferous vegetables, such as broccoli, cabbage, and cauliflower. Eating a diet high in these vegetables may have protective effects and lower cancer risk, but it is unclear if I3C supplementation can benefit humans due to its mixed effects in preliminary studies. Additionally, I3C may induce cytochrome P450 enzymes, which may cause interactions with several medications. It is recommended to speak to a healthcare provider before taking I3C supplements.
+
+ No, there is no evidence that Indole-3-Carbinol is recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Clinical trials have not yet been conducted to assess the efficacy of Indole-3-Carbinol for these purposes.
+
+ Indole-3-Carbinol (I3C) has been studied for potential effects on cancer patients undergoing treatment, although clinical evidence is limited. Preclinical studies suggest that I3C may have antiproliferative, anti-inflammatory, and antiangiogenic effects and may benefit patients with precancerous cervical dysplasia and vulvar intraepithelial neoplasia. In addition, I3C may enhance the effects of doxorubicin, vorinostat, tamoxifen, gemcitabine, acetylsalicylic acid, and fludarabine, as well as reverse the toxicities of dexamethasone. However, due to its ability to induce cytochrome P450 enzymes, I3C may interact with certain medications and further research is needed to determine the clinical efficacy of I3C in cancer patients.
+
+ Skin rash (5)(15).
+
+ Cytochrome P450 1A2 substrates.
+
+
+Low-dose naltrexone
+ Not specifically. Low-dose naltrexone is generally well tolerated. However, since it can interact with several CYP enzymes, including 2C9 and 2D6, it is important to talk to your doctor before taking it, especially if you are taking other medications. Additionally, it should not be taken by patients currently dependent on opioids, including those currently maintained on opiate agonists such as methadone or partial agonists like buprenorphine.
+
+ No, Low-dose naltrexone is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Although it has been studied and found to be generally well tolerated, there is not enough evidence to suggest that it is safe and effective for this purpose. Additional research is needed to determine the clinical relevance, including for low doses, of its interactions with chemotherapy drugs and other CYP450 substrates.
+
+ Low-dose naltrexone has been anecdotally claimed to support cancer patients during treatment, however there is no evidence from clinical trials that supports its use for this purpose. Pilot RCTs have suggested benefit for patients with moderate to severe Crohn’s disease, fibromyalgia, and major depressive disorder, but the efficacy for cancer has yet to be examined.
+
+ Low-dose naltrexone is generally well tolerated and mild side effects can include diarrhea, nausea, epigastric pain, altered mood, headache, and joint pain.
+
+ Patients should avoid chemotherapy drugs and CYP450 substrates while taking Low-dose naltrexone due to potential drug interactions.
+
+
+L-Theanine
+ No, there are no specific dietary restrictions or considerations for cancer patients using L-Theanine according to About Herbs Knowledge Base.
+
+ No. Data in humans is limited and there is currently no evidence to suggest that L-theanine is effective for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. It may be beneficial in treating neuropathy, but patients should discuss its use with their physician.
+
+ L-Theanine has been studied for its potential effects on cancer treatment, with preclinical studies suggesting neuroprotective and enhanced chemotherapeutic effects, as well as reduced chemotoxicity. In humans, small studies suggested improvements in sleep, but effects on anxiety are mixed. Epidemiological data suggest green tea consumption may contribute to stroke prevention, but it is unclear whether L-theanine alone may confer this benefit. Preliminary data suggest oral theanine along with cystine may reduce neuropathy in patients receiving oxaliplatin. However, most purported effects are not based on clinical trials and further research is needed to determine the efficacy of L-theanine for cancer patients. Patients undergoing chemotherapy should speak to their doctor before taking L-theanine as it could interact with chemotherapy drugs.
+
+ L-Theanine is thought to have relaxant, antioxidant, and neuroprotective effects. Studies suggest it may improve sleep and reduce anxiety, with mixed results on anxiety. It may also reduce neuropathy in patients receiving oxaliplatin. There are no reported side effects from taking L-theanine, but consuming large amounts of green tea can cause nausea, irritability, and GI upset because of the caffeine content.
+
+ Midazolam.
+
+
+Lutein
+ Cancer patients should be aware that lutein is best absorbed when taken with meals that are higher in fat. Additionally, beta-carotene supplementation may increase the risk of aggressive prostate cancer, lung cancer, and overall mortality, and may reduce the efficacy of cancer therapies. Patients with hormone sensitive cancers should consult with their physicians before taking lutein.
+
+ No, lutein is not recommended for managing common side effects of cancer treatment. It has not been studied in cancer patients and may have estrogenic effects, so patients with hormone sensitive cancers should consult with their physicians before using it. Lutein has been studied to protect against DNA damage, reduce biomarkers for coronary vascular disease, increase serum and plasma lutein, reduce inflammatory cytokines, and improve visual field in patients with retinitis pigmentosa. It may also protect against cataracts and reduce risks for some types of kidney, bladder, and breast cancers, but the effects are inconsistent. Therefore, lutein is not recommended for managing common side effects of cancer treatment.
+
+ No, lutein has not been studied in cancer patients. The evidence for its use to reduce cancer risk is mixed, with some studies indicating an inverse relationship between lycopene consumption and cancer risk, particularly lung, stomach, prostate, and hormone-positive breast cancers. However, clinical data on lycopene supplementation for prostate cancer prevention remains inconclusive, and other studies indicate that lycopene or tomato-based regimens do not prevent prostate cancer. More studies are needed to determine whether lycopene has protective effects in prostate cancer.
+
+ Lutein can be used to help prevent or reduce the risk of cataracts, macular degeneration, and other vision problems, as well as to help improve visual acuity. It may also help reduce the risk of some types of cancer, such as kidney, bladder, and breast cancer.
+
+ It is not stated in the given context that any drugs should be avoided while taking lutein, so I do not know.
+
+
+Lycopene
+ Cancer patients should be aware that lycopene may interact with alcohol and CYP2E1, and that long-term supplementation may not have a meaningful effect on total or cancer mortality more than a decade after supplementation ends. Additionally, beta-carotene supplements may increase the risk of lung cancer, reduce the efficacy of cancer therapies, and may not lower the risk of prostate cancer. Therefore, cancer patients should consult with their physicians before using lycopene supplements.
+
+ No, lycopene is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Lycopene is primarily used as an antioxidant and to prevent and treat cancer, heart disease, and macular degeneration. Clinical data on lycopene supplementation for prostate cancer prevention remain inconclusive, and more studies are needed to determine whether lycopene has protective effects in prostate cancer. As such, lycopene is not recommended for managing common side effects of cancer treatment.
+
+ Lycopene has been reported to have possible benefits for cancer patients during treatment. Some studies have reported that lycopene can enhance the efficacy of docetaxel, a chemotherapy agent used to treat prostate cancer (22, 37). Additionally, lycopene has been associated with decreased risk of prostate, hormone-positive breast, and lung cancers (3, 4, 5, 6, 7). However, there are conflicting results from clinical trials regarding the effects of lycopene on prostate cancer prevention (10, 11, 23, 28, 31, 32, 33, 34, 36). Furthermore, long-term supplementation may not have a meaningful effect on total or cancer mortality more than a decade after supplementation ends (49). As such, more research is needed to determine the efficacy of lycopene in cancer treatment.
+
+ Lycopene may be used to prevent and treat cancer, heart disease, and macular degeneration. In some small clinical trials, it has been suggested to be beneficial against exercise-induced asthma and benign prostatic hyperplasia. However, it has been associated with lycopenemia, characterized by a deep orange skin discoloration.
+
+ You should avoid alcohol while taking Lycopene, as there is a possible interaction between Lycopene and alcohol consumption. Clinical relevance is not known.
+
+
+Ma Zi Ren Wan
+ Patients with tree nut allergy should avoid MZRW as it contains apricot kernels.
+
+ No, Ma Zi Ren Wan is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. This formula is traditionally used to treat constipation and has been found to be beneficial in Asian populations for treating functional constipation. However, there is not enough evidence to determine its potential for relieving non-functional constipation or its effectiveness in diverse populations.
+
+ Ma Zi Ren Wan is not known to support cancer patients during treatment. There is no evidence to suggest that it has any beneficial effects for cancer patients. The available clinical evidence for Ma Zi Ren Wan is limited to its use for constipation in Asian populations. Studies involving pediatric and adult cancer patients with chemotherapy-induced and opioid-associated constipation suggest that Ma Zi Ren Wan is beneficial against functional constipation, but more well-designed trials are needed to strengthen the evidence base surrounding it.
+
+ Ma Zi Ren Wan can be used to treat constipation. It may also reduce symptoms such as straining, constipation, incomplete evacuation, and global constipation symptoms. Adverse reactions may include abdominal pain, cramping, bloating, diarrhea, gas, nausea, vomiting, headache, dizziness, urination difficulty, and worsened rhinitis.
+
+ None known.
+
+
+Maca
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Maca. However, because Maca has estrogenic effects, patients with hormone sensitive cancers should consult with their physicians before using it.
+
+ No, Maca has not been studied in cancer patients, so it is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Additionally, early observational data suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients, so caution should be used when considering Maca or other herbs for cancer treatment.
+
+ Maca is not known to specifically support cancer patients during treatment. There is limited evidence that suggests some Ayurvedic herbs may have anticancer potential, such as curcumin, but no studies have been conducted on maca specifically. Additionally, lifestyle changes and mind-body modalities, such as yoga and meditation, have been shown to improve sleep, mood, and quality of life, and reduce stress in cancer patients both during treatment and throughout survivorship.
+
+ Maca may help improve stamina, fertility, libido, and menopausal symptoms. Adverse reactions may include altered menstrual cycles, moodiness, cramps, gastritis, and insomnia. Flu-like symptoms and vomiting were reported in one study, and a case report showed maca may interfere with testosterone immunoassays.
+
+ It is not possible to answer this question without more information about the specific herb Maca and its drug interactions.
+
+
+Maitake
+ Patients should consult with their healthcare provider before taking maitake, as it may interact with hypoglycemic medications and warfarin. Patients should also be aware that maitake may have synergistic effects and may increase the effects of their hypoglycemic medications.
+
+
+No, there is no evidence that Maitake is effective in managing the common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Preclinical studies suggest potential protective effects against parasites, high insulin and lipid levels, and inflammation, but there is limited data on its effects in humans. Further studies are needed to evaluate its efficacy in treating cancer-related side effects.
+
+ Yes, Maitake is known to support cancer patients during treatment. Preclinical studies have shown that its extracts can protect against parasites, high insulin and lipid levels, and inflammation, as well as having antitumor potential, enhanced bone marrow colony formation, reduced doxorubicin toxicity, and enhanced interferon activity. In small clinical trials, Maitake extract has appeared to have immunomodulatory effects in postmenopausal breast cancer patients and enhanced neutrophil and monocyte function in patients with myelodysplastic syndrome. Additionally, a case series found that tumor regression or significant improvements in symptoms were observed in some subjects who took Maitake extract. More studies are needed to fully evaluate Maitake's anticancer potential.
+
+ Maitake may be helpful in treating diabetes, high cholesterol, hypertension, and immunostimulation. It may also have potential as an antitumor agent. However, it may not be appropriate for those taking hypoglycemic medications as it can have synergistic effects. Possible side effects include asymptomatic eosinophilia.
+
+ Avoid warfarin and hypoglycemic medications while taking Maitake, as they may interact and result in an elevation of INR levels or increase their effects.
+
+
+Milk Thistle
+ Yes, cancer patients should consult with their physician before using Milk Thistle, as it contains botanical ingredients with estrogenic effects that may affect hormone-sensitive cancers. Additionally, Milk Thistle may interact with certain drugs, including warfarin, and may reduce clearance of sirolimus and aripiprazole, or increase the side effects of UGT substrates. High doses of silibinin may also elevate bilirubin and liver enzymes.
+
+ Milk Thistle is not recommended for managing common side effects of cancer treatment such as nausea, fatigue, or immune system suppression. Milk thistle may have some benefits, such as improving fibrosis associated with nonalcoholic steatohepatitis and potentially reducing chemo-induced hepatotoxicity in children with acute lymphoblastic leukemia, however, the effects of milk thistle on cancer treatment side effects are not known. Additionally, indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients.
+
+ No, Milk Thistle is not known to support cancer patients during treatment. Studies of its antiproliferative effects on prostate cancer cells yielded conflicting data, and a retrospective study of breast cancer patients found that Milk Thistle did not improve quality of life or mood. There is no evidence that Milk Thistle can be used to prevent or treat any diseases.
+
+ Milk Thistle may help improve lipid profiles and glycemic indices in type 2 diabetics, reduce risk of anti tuberculosis drug-induced liver injury, accelerate wound healing following episiotomy, and improve severity of acne. It may also be useful against alcoholic liver disease, cirrhosis, and for improving fibrosis associated with nonalcoholic steatohepatitis. Common side effects include intermittent GI symptoms (sweating, nausea, vomiting, diarrhea, abdominal pain, weakness, and collapse), severe epistaxis, allergy involving episodes of itching and burning in the mouth, tongue swelling, difficulty swallowing, feeling of anxiety, and rapid pulse, bullous pemphigoid characterized by generalized itchy tense blisters and erosions.
+
+ Drugs that are metabolized by cytochrome P450 3A4, UGT substrates, sirolimus, haloperidol or risperidone, aripiprazole, and warfarin should be avoided while taking milk thistle due to herb drug interactions.
+
+
+Mistletoe (European)
+ Cancer patients should be aware of the potential for interactions with medications metabolized by the cytochrome P450 3A4 enzyme, or warfarin overdose, when using Mistletoe (European). Additionally, pregnant women should not consume mistletoe due to uterine stimulant activity of tyramine and unidentified constituents.
+
+ According to the About Herbs Knowledge Base, mistletoe is recommended for managing side effects of cancer treatment, such as reducing chemotherapy and radiotherapy side effects and improving symptoms and quality of life. Possible adverse effects of mistletoe include injection site reactions, chills, and fever, and long-term use may reduce T-cell function in cancer patients. Common side effects such as nausea, fatigue, or immune system suppression have not been specifically studied in relation to mistletoe, but there is some evidence that mistletoe may help reduce adverse events from monoclonal antibody therapy.
+
+ Yes, Mistletoe (European) is known to support cancer patients during treatment. Studies have shown that mistletoe helps improve symptoms and quality of life, reduce chemotherapy and radiotherapy side effects, and may help prolong survival. In two studies with 5-year follow-ups of breast cancer patients, mistletoe did not appear to negatively influence chemotherapy efficacy and affected reductions in persistent symptoms. In patients with advanced solid tumors, the addition of mistletoe allowed for higher gemcitabine doses to be used without apparent pharmacokinetic interactions. Additionally, mistletoe appeared to reduce adverse events from monoclonal antibody therapy. Benefits with mistletoe treatment in combination with medical care have also been reported.
+
+ Common symptoms or side effects from using mistletoe (European) include injection site reactions, fever, flu-like symptoms, leukocytosis, diarrhea, nausea, vomiting, headache, increased blood glucose, decreased blood pressure, syncope, generalized pruritus, and urticaria. In rare cases, fatalities have been reported due to excessive ingestion of mistletoe teas. Long-term use may reduce T-cell function in cancer patients.
+
+ Cytochrome P450 3A4 substrates.
+
+
+Moringa oleifera
+ Patients with cancer should consult with their healthcare provider before taking Moringa oleifera to determine whether it is safe and appropriate for them. Moringa leaves are edible, so they can be consumed as part of a balanced diet. However, no specific dietary restrictions or considerations have been reported for cancer patients using Moringa oleifera.
+
+ No, there is not enough evidence to recommend Moringa oleifera for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Although preclinical studies suggest various properties, such as anti-cancer, anti-inflammatory, and immunosuppressive effects, human studies are limited and more research is needed to determine its effectiveness.
+
+ 
+Yes, Moringa oleifera is known to support cancer patients during treatment. Preclinical studies suggest that leaf, seed, and root extracts of Moringa oleifera have anticancer effects and may help inhibit NF-kappaB, modulate brain monoamines, and increase glutathione activity (3)(4)(5)(6)(46). In addition, the plant extracts are used in folk remedies for their perceived medicinal properties. Products derived from this botanical are used to treat a variety of conditions including cancer.
+
+ Moringa oleifera may have potential benefits in treating infections, diabetes, high cholesterol, inflammation, and possibly cancer. However, there are some adverse reactions associated with the use of Moringa oleifera, including Stevens-Johnson Syndrome, cutaneous toxicity, and anaphylaxis. Pregnant and breastfeeding women should avoid the use of Moringa oleifera and people taking medications should consult with their healthcare provider before use. Moringa leaves can be eaten as food.
+
+ Cytochrome P450 substrates, including CYP3A4, and sitagliptin.
+
+
+N-Acetylcysteine
+ It is not clear whether N-acetylcysteine has any dietary restrictions or considerations for cancer patients. Studies suggest that indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92). Therefore, it is recommended to discuss any dietary or supplement plans with a medical professional before taking N-acetylcysteine.
+
+ N-Acetylcysteine has been studied for its potential to reduce cancer treatment-related side effects such as liver toxicity, neuropathy, mucositis, and poor hematopoietic function. However, it is unclear whether it has an effect on common cancer treatment side effects such as nausea, fatigue, or immune system suppression. More research is needed to determine the safety, feasibility, and efficacy of N-Acetylcysteine for these side effects.
+
+ N-Acetylcysteine (NAC) has been studied as a potential adjuvant therapy for cancer patients. Preliminary findings suggest that NAC may help reduce cancer treatment-related side effects such as liver toxicity, neuropathy, mucositis, and poor hematopoietic function. However, a large trial found that it did not inhibit formation of secondary head and neck or lung tumors, and a meta-analysis suggests it is not the most effective mucolytic agent for COPD. It is also unclear whether NAC, as an antioxidant, may alter cancer treatment effectiveness. Therefore, additional studies are needed to determine the safety, feasibility, and efficacy of NAC in cancer treatment.
+
+ N-Acetylcysteine may be used to treat drug-induced hepatotoxicity, to reduce exacerbations and inflammation in chronic lung disease, and to help improve or maintain lung function. It may also be used to treat compulsive disorders and depression, to reduce cancer treatment-related side effects such as liver toxicity, neuropathy, mucositis, and poor hematopoietic function. Common side effects include gastrointestinal disturbance, diarrhea, nausea, vomiting, fatigue, conjunctival irritation, skin rash, hypotension, anaphylaxis, asthma attacks, headache, and photosensitivity not attributable to location, season, or concomitant medication. Unpleasant product odor that requires masking has also been reported.
+
+ Nitroglycerin.
+
+
+Oldenlandia diffusa
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Oldenlandia diffusa. However, quality control issues have been reported so caution should be taken when purchasing this herb.
+
+ No, Oldenlandia diffusa is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Studies suggest it may possess anticancer and chemopreventive properties, but human data is lacking.
+
+ Oldenlandia diffusa is not mentioned in the given context. Therefore, we do not know if it is known to support cancer patients during treatment and what evidence supports its use.
+
+ Oldenlandia diffusa may be used to treat hepatitis, snake bites, tumors of the liver, lung, stomach, and rectum, as well as high cholesterol and arthritis. Studies suggest it may also possess anticancer and chemopreventive properties. However, quality control issues have been reported, and two similar species are commonly used as substitutes.
+
+ Quality control issues have been reported with Oldenlandia diffusa, and two similar species – Corymbosa LAM and Oldenlandia tenelliflora BL – are commonly used as substitutes for Herba Oldenlandiae. Therefore, it is important to avoid any other herbs or drugs while taking Oldenlandia diffusa to avoid potential herb-drug interactions.
+
+
+Papaya Leaf
+ Pregnant women and those with liver impairment should use caution when consuming C. papaya leaf in juice or extract form, as animal studies have raised concerns about potential toxicities with long-term use (15). Additionally, cancer patients should be aware that papaya leaf extract may interact with hypoglycemics, P-glycoprotein substrates, and some antibiotics (15). Clinical relevance and safety of these interactions has yet to be determined.
+
+ No, Papaya Leaf has not been studied for managing common side effects of cancer treatment. While it has demonstrated some anticancer potential in preclinical studies, clinical trials have not yet been conducted. Therefore, its safety and efficacy for this purpose is unknown.
+
+ Papaya leaf has been shown to have some antitumor properties in in vitro studies, and may support cancer patients during treatment. Clinical trials have reported benefits of papaya leaf extract in treating dengue fever and improving platelet counts, and preclinical studies have demonstrated antitumor activity and enhanced carboplatin effects in ovarian cancer cells, suppressed the growth of prostate cancer and pancreatic cancer cells, and inhibited pancreatic cancer stem-like cells. However, larger clinical studies are needed to determine the safety and efficacy of using papaya leaf as an alternative anticancer treatment.
+
+ Papaya leaf may help improve platelet counts, protect against infections, improve digestion, and enhance the immune system. However, mild gastrointestinal disturbances, rash, and potential toxicities may occur with long-term use. Pregnant women and those with liver impairment should use caution.
+
+ You should avoid hypoglycemics, P-glycoprotein substrates, and some antibiotics while taking Papaya Leaf due to herb-drug interactions.
+
+
+Pine Bark Extract
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Pine Bark Extract.
+
+ Pine Bark Extract has not been studied in cancer patients. Therefore, it is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Pine Bark Extract (PBE) has been studied in human cancer cell lines and in animal models, where it has demonstrated antiangiogenic and antioxidant effects, as well as antiproliferative effects against breast, colon, liver, lung, oral, prostate, and skin cancer cells (5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 30). In humans, a preliminary study in pancreatic cancer patients suggested PBE may improve outcomes in part by improving adherence to adjuvant chemotherapy (32), and there are a few case reports of tumor regression following consumption of PBE (11, 20, 21). However, well-designed trials are needed to confirm these effects.
+
+ Pine Bark Extract may be used to reduce menopausal, dysmenorrheic, and osteoarthritic symptoms, improve hyperpigmentation, erythema, and symptoms of endometriosis and lupus, improve endothelial dysfunction and chronic venous insufficiency, enhance memory in elderly participants, and improve erectile dysfunction symptoms when used in conjunction with L-arginine. Potential side effects include irritability and lower energy levels.
+
+ Anticoagulant and/or antiplatelet drugs.
+
+
+Pomegranate
+ Cancer patients should be aware that pomegranate intake may lower plasma LPS-binding protein levels, a marker for endotoxemia (33). Diabetic patients should be careful due to the sugar content of pomegranate. Additionally, pomegranate juice may increase the risk of rhabdomyolysis for patients on statin therapy (17).
+
+ No, there is no evidence that pomegranate is recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Studies suggest it may help with biomarkers of inflammation and vascular dysfunction, but there is no evidence that it is effective in managing the side effects of cancer treatment.
+
+ Pomegranate has been studied in cancer patients and has been suggested to have some benefit. For example, in men with favorable-risk prostate cancer on active surveillance, preliminary data suggest pomegranate fruit extract may alter biomarkers related to androgen signaling and oxidative stress (46). Pomegranate extract before surgery resulted in pomegranate metabolite accumulation in prostate tissue, but did not significantly lower 8-OHdG levels, a measure of oxidative damage (35). Data are conflicting on whether pomegranate juice can slow the rate of prostate-specific antigen increase in men with high PSA levels (2)(24). In newly-diagnosed CRC patients, pomegranate consumption may lower plasma LPS-binding protein levels, a marker for endotoxemia (33). Additionally, constituents such as ellagic acid and luteolin inhibit ovarian cancer metastasis by downregulating MMP2 and MMP9 (28). However, more studies are needed to determine the long-term implications of pomegranate use in cancer patients.
+
+ Pomegranate is generally well tolerated (25)(42). In studies, few related adverse events occurred, including mild to moderate nausea, constipation, and decreased appetite (36). Diarrhea occurred with higher doses in some patients (24). A case report showed transient elevated alkaline phosphatase in a 20-month-old boy, caused by daily consumption of pomegranate juice (47). Patients on statin therapy should use caution as pomegranate juice may increase the risk of rhabdomyolysis (17). Diabetic patients should be careful due to the sugar content of pomegranate.
+
+ Warfarin.
+
+
+Red Clover
+ Cancer patients should consult their physician before using Red Clover, as it contains botanical ingredients with estrogenic effects. Red Clover has not been studied specifically in cancer patients, so dietary restrictions or considerations are unknown.
+
+ No, Red Clover is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Red Clover has not been studied in cancer patients, and because it contains botanical ingredients that have estrogenic effects, patients with hormone sensitive cancers should consult with their physicians before using it.
+
+ Red clover is not mentioned in the given context and therefore we don't know if it is known to support cancer patients during treatment.
+
+ Red clover is traditionally used to treat skin disorders such as psoriasis and eczema, whooping cough, and mastitis. It is also widely promoted as a dietary supplement to relieve menopausal symptoms. Clinical data shows that supplementation with red clover isoflavones improves menopausal symptoms compared with placebo. In postmenopausal women, supplementation can also alleviate vasomotor and menopausal symptoms, reduce total cholesterol, and improve bone loss. However, red clover should be avoided by patients with hormone-sensitive cancers, as it has estrogenic activity. It may also increase the effects of anticoagulants and antiplatelet drugs and has been associated with toxic effects when used with methotrexate injections.
+
+ Patients should avoid anticoagulants/antiplatelets and methotrexate while taking red clover due to herb-drug interactions.
+
+
+Reishi Mushroom
+ Patients undergoing treatment for gastrointestinal cancer should be aware that taking reishi spore supplements may lead to an elevation in the serum tumor marker CA72-4. Additionally, reishi extracts may prolong INR, PT, and APTT, so patients taking anticoagulant or antiplatelet medications should be aware of this potential interaction. Lastly, reishi can enhance immune response, which may be beneficial for some cancer patients, but can also increase the risk of bleeding in those taking immunosuppressants. Patients should always consult their healthcare provider before taking reishi mushroom.
+
+ Reishi mushroom has been studied for its potential to help manage common side effects of cancer treatment, such as nausea, fatigue, and immune system suppression. It has been found to have immunomodulatory, anti-inflammatory, and chemopreventive effects. In preclinical studies, various formulations suggest protective effects against parasites, high insulin and lipid levels, and inflammation. In murine models, orally administered extracts have promoted maturation of hematopoietic cells to functionally active myeloid cells, enhanced peripheral blood leukocyte recovery following chemotoxic bone marrow injury, and protected against cyclophosphamide-induced immunosuppression. In small trials, oral maitake extract has appeared to have immunomodulatory effects in postmenopausal breast cancer patients and enhanced neutrophil and monocyte function in patients with myelodysplastic syndrome. However, more studies are needed to determine the safety and effectiveness of reishi in cancer treatment.
+
+ Reishi mushroom has been studied as a potential adjunctive cancer treatment. Clinical studies suggest that it may help improve quality of life in non-small cell lung cancer patients undergoing chemotherapy (48). Preclinical findings also suggest it has immunomodulatory (45) and chemopreventive effects (21)(46), enhances the efficacy of radiotherapy (22), and increases sensitivity of ovarian cancer cells to cisplatin (27). However, randomized controlled trials do not support the use of reishi for reducing cardiovascular risk factors associated with type 2 diabetes (38)(43), and reishi did not influence blood or anthropometric measurements in patients with fibromyalgia (49). More research is needed to determine the safety and effectiveness of reishi as an adjunctive cancer treatment.
+
+ Reishi mushroom is thought to have immunostimulant, renoprotective, anti-inflammatory, and hepatoprotective properties. It has been used to improve lower urinary tract symptoms in men, lower blood sugar levels, and reduce cholesterol. It may also help prevent cisplatin-induced nephrotoxicity. However, it can increase the risk of bleeding and has been associated with hepatotoxicity, pseudoparasitosis/chronic diarrhea, and hypereosinophilia with hepatic nodules.
+
+ Anticoagulants / Antiplatelets, Immunosuppressants, Chemotherapeutic agents, and Cytochrome P450 substrates.
+
+
+Resveratrol
+ Patients with hormone-sensitive cancers should use caution as resveratrol exhibits estrogen-like properties and activates transcription by both estrogen and androgen receptors that may lead to the stimulation of cancer cell proliferation (18). Additionally, indiscriminate use of commercially available probiotics may be harmful in the setting of immune checkpoint blockade treatment in cancer patients (92). Therefore, cancer patients should discuss their use of resveratrol with their treating physician.
+
+ No, the About Herbs Knowledge Base does not recommend Resveratrol for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. There have been limited trials on the use of Resveratrol for cancer patients, and its efficacy is unknown. In addition, Resveratrol exhibits estrogen-like properties and activates transcription by both estrogen and androgen receptors that can lead to the stimulation of cancer cell proliferation. Therefore, it is not recommended for managing common side effects of cancer treatment.
+
+ No, there is currently not enough evidence to support the use of resveratrol in cancer patients. Studies conducted on resveratrol for cancer patients have yielded conflicting data, and some studies have suggested that resveratrol may even stimulate cancer cell proliferation due to its estrogen-like properties. Therefore, larger and better-designed trials are needed to determine the circumstances under which resveratrol might demonstrate safety and utility in cancer patients.
+
+ Resveratrol may help improve chronic pain, somatic menopausal symptoms, circulatory function, and well-being. It may also help promote circulatory system health, lower the risk of cardiovascular diseases in overweight and obese pediatric cases, improve symptoms in rheumatoid and osteoarthritis, and have bone-protective effects. Adverse reactions may include mild to moderate gastrointestinal symptoms and diarrhea at high doses (2.5 and 5 g daily). Contact dermatitis can also be caused by resveratrol.
+
+ Patients taking resveratrol should avoid drugs that are metabolized by CYP3A4, 2D6, and 2C9, such as antiplatelets and carbamazepine, as resveratrol can affect the levels of these drugs. It can also increase the risk of adverse effects. Use of this supplement should be discussed with the treating physician.
+
+
+Rhodiola
+ Cancer patients should consult with their physician before using Rhodiola, as it contains botanical ingredients with estrogenic effects that may impact hormone-sensitive cancers. Additionally, patients taking prescription antidepressant medications should use Rhodiola with caution, as concurrent use was reported to cause tachyarrhythmia.
+
+ In the given context, it does not appear that Rhodiola is recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. The clinical summary mentions that in one study, it was better tolerated and had fewer side effects than sertraline, but did not mention any effects on cancer treatment side effects. The mechanism of action does not mention any effects on common cancer treatment side effects either.
+
+ Rhodiola rosea has not been studied extensively in cancer patients during treatment, so there is limited evidence to support its use. Small studies and animal studies suggest that Rhodiola may have potential benefits for physical endurance, mental performance, fatigue, stress, mild-to-moderate depression, and generalized anxiety disorder. However, the systematic review evaluating rhodiola trials determined that higher reporting quality and better methodological quality are needed (25). Therefore, it is not recommended to use Rhodiola rosea for cancer patients during treatment.
+
+ Rhodiola may help improve physical endurance, mental performance, reduce fatigue, stress, and symptoms of generalized anxiety disorder and mild to moderate depression. Possible side effects include dizziness and dry mouth.
+
+ You should avoid CYP3A4, CYP2C9, and P-glycoprotein substrates, as well as antidepressants, antihypertensives, and CNS stimulants while taking Rhodiola.
+
+
+SAM-e
+ Patients with hormone sensitive cancers should consult with their physicians before taking SAM-e, as it contains botanical ingredients with estrogenic effects. Patients on antidepressants or with bipolar disorder should avoid this supplement without the supervision of the treating physician due to case reports of mania, serotonin syndrome, or other side effects. Immunocompromised individuals may have an increased risk of Pneumocystis carinii infection with SAM-e. Generally, SAM-e is well-tolerated but patients should discuss any use of this supplement with their treating physician.
+
+ SAM-e may potentially help reduce some cancer treatment side effects such as hair loss, abdominal pain, loss of appetite, diarrhea, fatigue, nausea, head and neck lymphedema, and salivary gland damage, according to a few studies. However, more studies are needed and it is recommended that supplementation in patients with low levels or during active treatment is done under the guidance of healthcare practitioners in cancer populations.
+
+ 
+SAM-e is not known to support cancer patients during treatment. In an animal study, Essiac, a supplement containing SAM-e, demonstrated antioxidant and cytotoxic properties, but a retrospective study of breast cancer patients found that Essiac did not improve quality of life or mood. There is also no clear evidence of cancer preventive potential for SAM-e in humans. In addition, long-term supplementation may increase the risk for certain types of skin cancer. Therefore, it is not recommended to use SAM-e as a supplement for cancer treatment.
+
+ SAM-e may be used to enhance mood, brain and neural function, joint mobility, and liver detoxification. It may also have antidepressive, neuroprotective, anti-inflammatory, and chondroprotective effects. Adverse reactions may include headache, mild GI upset, flatulence, nausea, vomiting, diarrhea, and in patients with bipolar disorder, manic phase. It should be avoided if taking other supplements such as 5-HTP or St John’s wort or if taking serotonergic medications including antidepressants.
+
+ Patients should avoid taking 5-HTP, St John's wort, clomipramine, levodopa, tricyclics, MAOIs, SSRIs, and antidepressants/anxiolytics while taking SAM-e, due to the risk of herb-drug interactions such as serotonin syndrome, mania, and other side effects.
+
+
+Scutellaria baicalensis
+
+No, there are no specific dietary restrictions or considerations for cancer patients when using Scutellaria baicalensis. However, patients should monitor their high-sensitivity C-reactive protein and triglycerides levels when taking baicalein tablets. Additionally, patients may experience hepatotoxicity with some supplements and should use caution when taking herbal supplements.
+
+ It is not clear if Scutellaria baicalensis is recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Preclinical data suggest that compounds in S. baicalensis may be neuroprotective, anticonvulsant, and anti-inflammatory, but studies in humans are quite limited. A preliminary study of S. baicalensis along with metformin appeared to improve glucose tolerance, inflammation, and gut microbiota in patients with type 2 diabetes, and an herbal supplement containing S. baicalensis reduced symptoms of osteoarthritis. However, it is not known if the herb would exert similar effects by itself, and cases of hepatotoxicity with some supplements have been reported. More research is needed to determine the efficacy and safety of S. baicalensis for managing common side effects of cancer treatment.
+
+ Scutellaria baicalensis has been used in traditional Chinese medicine to treat a variety of conditions including cancer. Preclinical data suggests that compounds in S. baicalensis may cause apoptosis in cancer cells and protect against doxorubicin-induced cardiotoxicity. Studies in humans are limited, but a preliminary study of S. baicalensis along with metformin appeared to improved glucose tolerance, inflammation, and gut microbiota in patients with type 2 diabetes. An herbal supplement containing S. baicalensis also reduced symptoms of osteoarthritis. However, it is not known if the herb would exert similar effects by itself, and cases of hepatotoxicity with some supplements have been reported.
+
+ Scutellaria baicalensis may help treat cancer, arthritis, and hepatitis. In humans, it has been suggested to improve glucose tolerance, inflammation, and gut microbiota in patients with type 2 diabetes. It has also been used to reduce symptoms of osteoarthritis. However, cases of hepatotoxicity with some supplements have been reported. Possible side effects include elevated high-sensitivity C-reactive protein and high triglycerides, hepatotoxicity, and pneumonitis.
+
+ You should avoid anticoagulants/antiplatelets, statins, CYP450 substrates, and SLC transporters while taking Scutellaria baicalensis, due to herb drug interactions.
+
+
+Scutellaria barbata
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Scutellaria barbata. However, it is important to consult with a healthcare professional before taking any herbal supplement.
+
+ No, there is not enough evidence to suggest that Scutellaria barbata is effective in managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Scutellaria barbata has been studied in preclinical models for its potential to treat a range of cancers, including colon, lung, and liver cancer. Studies suggest that constituents of S. barbata, including flavonoids, polysaccharides, and alkaloids, induce apoptosis, inhibit cell proliferation and angiogenesis, downregulate phospho-c-Met expression and downstream phospho-Erk/Akt signaling, and inhibit NF-kB-mediated inflammation and oxidative stress. A large long-term population study identified S. barbata among the single herbs used in TCM that may reduce risk of hepatocellular carcinoma in hepatitis B patients, and another study found association with improved overall survival. Small studies also suggest it is safe and may benefit patients with advanced breast cancer. Further research is needed to confirm these effects.
+
+ Scutellaria barbata may help treat bacterial infections, hepatitis, tumors, and act as a diuretic. It may also reduce risk of hepatocellular carcinoma in hepatitis B patients, improve overall survival, and benefit patients with advanced breast cancer. No adverse reactions or contraindications have been reported.
+
+ Anticoagulants/antiplatelets, statins, CYP450 substrates, and SLC transporters should be avoided while taking Scutellaria barbata due to possible herb-drug interactions.
+
+
+Shen Ling Bai Zhu San 
+ Cancer patients should consult their physicians before using Shen Ling Bai Zhu San, as it contains Ren Shen (Asian Ginseng) and Gan Cao (Licorice), which have estrogenic properties. Additionally, Shen Ling Bai Zhu San may cause constipation, nausea, vomiting, abdominal distention, rash, and allergy.
+
+ No, Shen Ling Bai Zhu San is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. It is primarily used to treat chronic diarrhea and has been found to be effective in treating ulcerative colitis, chronic diarrhea, and diarrhea-predominant irritable bowel syndrome. It may also have antitumor and antimetastatic effects.
+
+ Shen Ling Bai Zhu San has been used to support cancer patients during treatment. Clinical data suggest that SLBZS may improve progression-free survival in patients with postoperative recurrence of non-small cell lung cancer by preventing nutritional disorders (27). Preclinical studies suggest that SLBZS may protect against Alzheimer's disease (13) and may prevent muscle atrophy by lowering oxidative stress (19). It also exhibits antitumor and antimetastatic properties (2) (3) (4) (5) (6) (12). In oncology settings, the formula has been reported to exert immunomodulatory effects in pancreatic cancer patients (21), increase survival time in patients with lung cancer (8) (27), and alleviate hematotoxicity in patients with breast cancer receiving chemotherapy (18). Additional trials are underway to determine effectiveness against cancer-related fatigue (22) and anorexia (23).
+
+ Shen Ling Bai Zhu San may help improve chronic diarrhea, abdominal pain, and fever, and may also be effective in treating post-surgery colon cancer. However, it may cause constipation, nausea, vomiting, abdominal distention, rash, and allergy. It should be discontinued at least one week prior to surgery.
+
+ You should avoid S-1 (Tegafur/gimeracil/oteracil) while taking Shen Ling Bai Zhu San, as it may inhibit absorption of gimeracil and reduce plasma levels of 5-FU.
+
+
+Siberian Ginseng
+ Patients with hormone-sensitive cancers should consult their physicians before using Siberian Ginseng, as it contains Shan Yao (Chinese Yam related to Wild Yam) and Gan Cao (Licorice), which have estrogenic properties. In addition, Shen Ling Bai Zhu San contains Ren Shen (Asian Ginseng) and should therefore be discontinued at least 1 week prior to surgery. Recommended doses of Siberian Ginseng should not be exceeded, and products that aren’t standardized should be avoided, especially when combined with anticoagulants or some CYP450 substrates.
+
+ Studies in humans are limited, but Siberian ginseng may help improve serum lipid profiles, relieve pain in patients with knee osteoarthritis, and help improve physical and mental fatigue. However, there is not enough evidence to determine whether it is effective for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression.
+
+ Studies in humans investigating the effects of Siberian Ginseng on cancer patients during treatment are quite limited. Preliminary data suggests that it may help improve immune functioning in various populations (19)(21)(47), reduce genotoxicity and improve quality of life in patients with ovarian cancer (43), and may reduce the risk of endometrial cancer in breast cancer survivors (38). However, more studies are needed to assess the utility and safety of this botanical.
+
+ Siberian ginseng is thought to improve strength and stamina, reduce the number and severity of colds, improve serum lipid profiles, and help improve glucose control in diabetics. It may also help reduce fatigue, improve working memory, and exhibit neuroprotective, hypoglycemic, and cell protective effects. Adverse reactions associated with Siberian ginseng include dry mouth, tachycardia, nausea, vomiting, diarrhea, insomnia, and nervousness. Case reports have also linked Siberian ginseng to mania, gynecomastia, uncontrolled facial movements, pulmonary embolism, perioperative bleeding, and liver toxicity.
+
+ You should avoid anticoagulants, antihypertensive and hypoglycemic drugs while taking Siberian Ginseng, as these drugs may have additive effects.
+
+
+Stevia
+ Cancer patients should talk to their doctor before taking stevia, as there is a lack of knowledge on how non-nutritive sweeteners including stevia may affect them. Pregnant women should not consume this herb, as there is a lack of knowledge on how non-nutritive sweeteners including stevia may affect offspring.
+
+ No, there is no scientific evidence that suggests that Stevia can be used to manage common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. The research suggests that stevia has anti-inflammatory and hepatoprotective effects, and can reduce hypertension and hyperglycemia, but there is no evidence to suggest it can be used to manage side effects of cancer treatment.
+
+ No, there is no evidence to suggest that Stevia supports cancer patients during treatment. There have been studies that have shown that Essiac may have some antioxidant and cytotoxic properties, as well as some potential antiproliferative effects on prostate cancer cells, but no conclusive evidence has been found. Additionally, a retrospective study of breast cancer patients found that Essiac did not improve quality of life or mood. Therefore, there is no evidence to support the use of Stevia to support cancer patients during treatment.
+
+ According to the About Herbs Knowledge Base, stevia has been found to reduce hypertension and hyperglycemia, inhibit tumor-promoting factors, inhibit hepatic gluconeogenesis, and increase insulin sensitivity in animal studies. Adverse reactions reported in case studies include abdominal fullness, myalgia, nausea, and asthenia, as well as moderate restless leg syndrome.
+
+ Verapamil.
+
+
+Suan Zao Ren Tang 
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Suan Zao Ren Tang.
+
+ No, Suan Zao Ren Tang is not recommended for managing common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. According to the About Herbs Knowledge Base context, Suan Zao Ren Tang is primarily used to manage insomnia, anxiety, and poor sleep quality. It has also been found to reduce fatigue and insomnia severity index in cancer patients, but it is not recommended for managing other side effects of cancer treatment.
+
+ Suan Zao Ren Tang has been shown to improve fatigue and reduce insomnia severity in cancer patients. In one clinical study, modified SZRT formulas affected significant reductions in fatigue and insomnia severity index (5), and anxiety scores (6). Additionally, an observational study found that SZRT enhanced daytime functioning in climacteric women with poor sleep quality (4). A systematic review/meta-analysis determined that SZRT confers short-term benefits in individuals with sleep disturbance or insomnia (7).
+
+ Suan Zao Ren Tang is used to treat insomnia and anxiety, and its side effects include sleep disruption, dizziness, dry mouth, facial skin rash, urinary urgency, constipation, diarrhea, fatigue, lethargy, and sweating.
+
+ Serotonin reuptake inhibitors and monoamine oxidase inhibitors.
+
+
+Taurine
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Taurine.
+
+ No, taurine is not mentioned in the CAAT Clinical Summary as an option to manage common side effects of cancer treatment. The CAAT protocol is meant to be maintained with supplements such Superoxide Dismutase, curcumin, parsley, quercetin, lycopene, Vitamin D and green tea extract, and taurine is not mentioned as one of those supplements.
+
+ Taurine is not mentioned in this context. Therefore, there is no evidence to suggest that it supports cancer patients during treatment.
+
+ Taurine may help improve exercise performance, reduce triglycerides and improve lipid metabolism, increase adiponectin levels, decrease inflammation and lipid peroxidation, reduce blood pressure, reduce muscle cramps, improve cognitive function, and prevent delirium following liver transplantation. However, it may increase infection risk, delay learning and memory, and when co-administered with ethanol, drastic reductions in blood glucose resulting in death may occur.
+
+ It is not possible to answer this question without more information about the herbs present in Taurine or other drugs you are taking, as there are no known herb-drug interactions for taurine.
+
+
+Xiao Yao San
+ No, there are no specific dietary restrictions or considerations that cancer patients should be aware of when using Xiao Yao San. However, patients with hormone-sensitive breast cancer should discuss with their physicians the risks and benefits of starting or continuing Xiao Yao San and its modified form.
+
+ Xiao Yao San has been studied for its potential to reduce symptoms associated with cancer treatment, such as mood, anxiety, fatigue, insomnia, and functional gastrointestinal disorders. However, the studies do not specifically mention reducing the common side effects of cancer treatment, such as nausea, fatigue, or immune system suppression. Therefore, it is not recommended for the management of these side effects.
+
+ Yes, Xiao Yao San (XYS) is known to support cancer patients during treatment. According to the About Herbs Knowledge Base, Jia Wei XYS is the most prescribed product for breast cancer patients and a large retrospective study found that Jia Wei XYS was frequently utilized by breast cancer patients treated with tamoxifen, with notable reductions in the risk of endometrial cancer. In addition, a study of cervical cancer patients in Taiwan reported reduction in mortality rate and improvement in survival probability with adjunctive use of Jia Wei XYS. The About Herbs Knowledge Base also reports that both XYS and Jia Wei XYS have been studied for potential anxiolytic effects, and Jia Wei XYS was found to be comparable to sertraline in improving HAMD, HAMA, and Clinical Global Impression Scale scores with sustained benefits at the 12-week follow-up. Despite current evidence suggesting benefits of both XYS and Jia Wei XYS, larger, methodologically-robust trials are needed to generate more definitive data.
+
+ Xiao Yao San may be used to treat depression, anxiety, stress, and symptoms associated with climacteric syndrome such as mood, fatigue, depression, and insomnia. Adverse reactions may include headache, dizziness, fatigue, and mild diarrhea.
+
+ 5-fluorouracil (5-FU), Paclitaxel, and Tamoxifen.
+
+
+Zinc
+ Yes, cancer patients should be aware that zinc dyshomeostasis has been implicated in breast cancer as a modulator of oxidative stress, DNA damage response/repair pathways, and cell proliferation/apoptosis. Zinc dysregulation in cancer is cell-type specific, so it is important to consult with a healthcare provider to determine the correct dosage and dietary restrictions for individual cases.
+
+ Zinc may help manage some symptoms associated with cancer treatments, such as taste disturbances, mucositis, and fatigue, but evidence is mixed. Studies suggest that supplementation may reduce infection, mucositis, and fatigue in some patients undergoing chemotherapy, but not in all cases. Overall, zinc may help reduce incidence of radiation-induced dysgeusia, but have minimal effects against ongoing symptoms. It is not recommended for the management of nausea, fatigue, or immune system suppression.
+
+ Studies have mixed results on zinc's effectiveness for cancer patients during treatment. A meta-analysis suggests that zinc-based therapy may reduce incidence of radiation-induced dysgeusia, but have minimal effects against ongoing symptoms (85). Small studies suggest it may help reduce infection or fatigue in some patients undergoing chemotherapy (69)(73). Supplementation was reported to reduce mucositis in some patients receiving radiation or chemotherapy (38)(77), but not in head and neck cancer patients (39). Data are also mixed on whether it can help in taste preservation (40)(41)(42) or improve survival (43)(44). In general, more research is needed to determine if zinc is effective for cancer patients during treatment.
+
+ Zinc may help reduce common cold symptoms, respiratory tract infections, diarrhea, markers of insulin resistance and metabolic syndrome in children, enhanced T-cell function in the elderly, and symptoms associated with cancer treatments. Possible adverse reactions include taste disturbances, nausea, vomiting, dyspepsia, and diarrhea; with high doses, copper deficiency, depressed immune function, headache, chills, fever, and fatigue; and itching or pain, hypopigmentation, erythema, swelling, scaling, and blackening when used topically. Intranasal application of zinc can cause anosmia and overuse of zinc-containing denture adhesives can cause hyperzincemia and hypocupremia.
+
+ You should avoid taking fluoroquinolones (ciprofloxacin, levofloxacin, and gatifloxacin), tetracyclines (doxycycline and minocycline), penicillamine, and thrombopoietin receptor agonists (eltrombopag) while taking zinc, due to possible herb drug interactions.
+
+
+Tamoxifen
+ Soy, Genistein Combined Polysaccharide (GCP), and Notoginseng may antagonize the effects of Tamoxifen on estrogen-dependent breast cancer. Avoid taking Essiac, as it can potentially inhibit cytochrome P450 enzymes. Do not take Yunnan Baiyao or Zyflamend, as they may have additive effects with chemotherapy drugs. Diindolylmethane (DIM) may be beneficial, as it modulates Phase I metabolism.
+
+
+Anastrozole
+ You should avoid herbs with estrogenic effects, such as sage, kudzu, red clover, licorice, and black cohosh, while taking Anastrozole. Additionally, it is best to avoid ginseng, L-arginine, and Angelica root extract.
+
+
+Imatinib
+ Sage, kudzu, red clover, licorice, black cohosh, damiana leaf, capsaicin, ginkgo, and ginseng.
+
+
+Pembrolizumab
+ Patients taking Pembrolizumab should avoid herbs with estrogenic effects, as these could potentially interfere with the effectiveness of this treatment.
+
+
+radiation therapy
+ According to the About Herbs Knowledge Base, supplements with antioxidant properties are not recommended during chemotherapy, which is often used in radiation therapy. Herbs with known antioxidant properties that are commonly used in Ayurvedic medicine include Curcuma longa (curcumin), Zingiber officinale (ginger), Allium sativum (garlic), Withania somnifera (ashwagandha), Commiphora mukul (guggul), Boswellia serrata (Boswellia), Centella asiatica (gotu kola), Trigonella foenum-graecum (fenugreek), Coccinia indica, Pterocarpus marsupium, Mucuna pruriens, and Terminalia chebula. Therefore, these herbs should be avoided while taking radiation therapy due to potential herb-drug interactions.
+
+
+chemotherapy
+ Patients taking chemotherapy drugs should avoid herbal supplements with antioxidant properties, such as Juice Plus+®.
+
+
+fatigue
+ Panax ginseng (Ginseng), Angelica sinensis (Dong quai), Paeonia lactiflora (Peony), Atractylodes macrocephala (Atractylodes), Poria cocos (Hoelen), Cinnamomum cassia (Cinnamon), Astragalus membranaceus (Astragalus), Liqusticum wallichii (Cnidium), Glycyrrhiza uralensis (Licorice), and Rehmannia glutinosa (Rehmannia).
+
+
+mood/anxiety
+ According to the About Herbs Knowledge Base, herbs that may be helpful for mood/anxiety symptoms include Bupleuri radix (Chai Hu), Angelicae radix (Dang Gui or Dong Quai), Paeoniae radix alba (Bai Shao), Atractylodis rhizome macrocephalae (Bai Zhu), Poria cocos (Fu Ling), Zingiberis siccatum rhizome (Sheng Jiang), Menthae haplocalycis (Bo He), and Glycyrrhizae radix (Gan Cao or Licorice). A modified version known as Dan Zhi XYS or Jia Wei XYS includes two additional herbs with cooling properties: Cortex Moutan (Mu Dan Pi) and Fructus Gardeniae (Zhi Zi).
+
+
+insomnia
+ Some common herbs for insomnia symptoms include hops, chamomile, suan zao ren tang, and valerian. Hops can help improve sleep quality and insulin sensitivity in patients with type-2 diabetes. Chamomile can help reduce stress, anxiety, and depression, as well as improve sleep quality and efficiency. Suan zao ren tang has been shown to reduce insomnia severity and improve sleep quality and efficiency. Valerian has been shown to improve anxiety and sleep quality.
+
+
+GI
+ Some common herbs for GI symptoms include ginger (Zingiber officinale, Zingiberis rhizoma), burdock root, rhubarb, and sheep sorrel (all found in Essiac), ginseng and atractylodes (found in Shen Ling Bai Zhu San). Ginger is believed to have antiemetic, anticancer, anti-inflammatory, anti-drug-dependence, and hypoglycemic effects. Essiac can stimulate secretion of mucosa and water, as well as peristalsis, and may have chemopreventive effects. Shen Ling Bai Zhu San is primarily used for chronic diarrhea, and may also improve overall CINV, appetite, and quality of life.
+
+
+acid reflux
+ Some herbs that have been found to help with acid reflux symptoms include ginger, licorice, chamomile, marshmallow root, cinnamon, turmeric, and fennel.
+
+
+constipation
+ Ma Zi Ren Wan (Hemp Seed Pill, Hemp Seed Formula, Mashiningan, TJ-126) is commonly used for constipation. It consists of Huo Ma Ren (Fructus Cannabis), Da Huang (Radix et Rhizoma Rhei), Bai Shao (Radix Paeoniae Alba), Xing Ren (Semen Armeniacae Amarum), Zhi Shi (Fructus Aurantii Immaturus), and Hou Pu (Cortex Magnoliae Officinalis).
+
+
+diarrhea
+ Ginseng (Panax ginseng C.A. Mey or Asian Ginseng), Fu Ling (Poria cocos (Schw.) wolf), Bai Zhu (Adactylies macrocephala Koidz Rhizome), Gan Cao (Glycyrrhiza uralensis fisch or Licorice), Bai Bian Dou (Dolichos lablab), Shan Yao (Dioscore opposita thumb), Lian Zi (Nelumbo nucifera), Jie Geng (Platycodon grandifloras (Jacq.) A. DC.), Sha Ren (Amomum villosum Lour.), and Yi Yi Ren (Coix lacryma-jobi L. var. ma-yuen (Roman.) Stapf) are all herbs commonly used to treat chronic diarrhea.
+
+
+immune support
+ Herbs that may help support immune system symptoms include ashwagandha (Withania somnifera), guggul (Commiphora mukul), Boswellia (Boswellia serrata), gotu kola (Centella asiatica), curcumin (Curcuma longa), ginger (Zingiber officinale), aloe (Aloe barbadensis), garlic (Allium sativum), Gymnema sylvestre, Momordica charantia, fenugreek (Trigonella foenum-graecum), Coccinia indica, Pterocarpus marsupium, Mucuna pruriens, Asparagus racemosus, Emblica officinalis, Piper longum, Terminalia chebula, and Swarna Bhasma.
+
+
+hot flashes
+ Sage, kudzu, red clover, licorice, and black cohosh are some herbs that are known to have estrogenic effects, which can help with hot flashes. Capsaicin, a component of capsicum, may also help with hot flashes by causing depolarization of C-fiber polymodal nociceptors and releasing substance P.
